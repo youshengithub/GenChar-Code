@@ -1,0 +1,1483 @@
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Acne
+  input: anything that can be eaten to avoid acne fast.?
+  medications:
+  - category: Antibiotics
+    name: Clindamycin
+  output: Hi .dear user..., Thanks for using Chat Doctor., There is no relation between
+    diet and acne.but suggestion is avoided spicy, jenky and oil foods., Regular taking
+    of fresh fruits, fresh vegetables will give good result., Plenty of oral fluids
+    will eliminate the toxins in the liver.good for Acne., ACNE is due to hyperactivity
+    of hormones that increases fatty synthesis .so avoid of acne is difficult ...good
+    maintaining at the acne site (hygiene)with frequent. Washes with Triclosan soap.applying
+    of clindamycin cream... 2 times daily ok. Good luck...
+  total_length: 598
+- diseases:
+  - category: Mental Health Disorders
+    name: Anxiety disorder
+  input: Im scared. I keep thinking about life and cant get my mind off it. Ive thrown
+    up 4 times and had trouble getting to sleep. I cant get it off my mind. I feel
+    terrible. I dont feel right & I feel insane. Nothing seems normal to me anymore.
+    is this normal?
+  medications:
+  - category: Psychotropics
+    name: Clonazepam
+  output: Hello, Thanks for choosing Chat Doctor for posting your query. I have gone
+    through your question in detail and I can understand what you are going through.
+    Your excess worry if it is interfering with your normal activities then it is
+    a problem. It is possible that you could be suffering from an anxiety disorder
+    and this will require proper treatment. Paroxetine and clonazepam are good Chat
+    Doctor.
+  total_length: 653
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: My Mother was suffering from Mouth Ulcer. I gave her Metronidazole (400 mg)
+    , twice in a day for a week.  She was relieved from the mouth ulcer and pain.
+    But after one week she is again complaining for the same problem. What drug should
+    i give to her ?
+  medications:
+  - category: Antibiotics
+    name: Metronidazole
+  output: Thanks for your query, I have gone through your query, the ulcers could
+    be authors dermatitis or herpetic ulcer or traumatic ulcer. Consult your oral
+    physician and get it diagnosed first. For reducing pain you can take topical anesthetic
+    and analgesics. No need to take metronidazole. Based on the diagnosis or identification
+    of the cause we can treat accordingly. I hope my answer will help you, take care.
+  total_length: 659
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: I am a 58 year old man. I had hernia surgery a month ago and everything has
+    been fine. Today I woke up with pain in my stomach and my stool is black. I recently
+    had the flu this past week. Is this normal?
+  medications:
+  - category: Gastrointestinal
+    name: Pantoprazole
+  output: Hello and welcome to Chat Doctor. As you said that you had flu recently,
+    for which you might have taken analgesic medications. There medications are known
+    to cause gastritis and sometime also bleeding from the gastric mucosa. This blood
+    due to its reaction with acid gives black color to stool. You will require a course
+    of proton pump inhibitor like pantoprazole to your gastric ulcer. Now onwards
+    make habit of taking painkiller along with antacid. Best of luck.
+  total_length: 668
+- diseases:
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: Hello, one week ago I dislocated and slightly fractured my knee. Now whenever
+    I stand up, my foot starts turning blue, even without putting pressure on it.
+    I am wearing the cast given to me by the hospital, but it turns blue even without
+    the cast. What should I do?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  output: Hello, Fractures which extend into the joint cavity can cause severe pain
+    due to associated arthritis. As first line management, you can take analgesics
+    like paracetamol or diclofenac for pain relief. If symptoms persist you can consult
+    an orthopaedician and plan for a steroid injection to the joint cavity. Hope I
+    have answered your query. Let me know if I can assist you further. Take care Chat
+    Doctor.
+  total_length: 670
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: I have finished my anti rabies shots 1 week ago, then a while ago, a big
+    dog jumped towards my butt so i didn t see if he bit me or not, but there are
+    2 tiny holes. the dog is really big so i think it s just a scratch from its claws.
+    Do i need to get vaccinated again?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: His per the latest recommendations, anyone who has a pre- or post-exposure
+    prophylaxis of rabies vaccine, and is re exposed, need not take any boosters if
+    the repeat exposure occurs within three months of previous vaccination. If three
+    months have elapsed, then you need to take two boosters at day 0 and day 3. Hope
+    I have answered your query. Let me know if I can assist you further. Regards Chat
+    Doctor.
+  total_length: 674
+- diseases:
+  - category: Respiratory System
+    name: Sinusitis
+  input: i have chest tightness, feeling like my chest/back are being squeezed by
+    a vice grips, slight abdominal discomfort (gas/bloating) and upper abdominal pain,
+    sinus headaches, dizziness and fatigue.  this has been going on for the past 4
+    days. any ideas?
+  medications:
+  - category: Antibiotics
+    name: Ciprofloxacin
+  output: Hi thanks for contacting Chat Doctor... According to history here you could
+    have acute viral infection that can lead abdominal pain and muscular pain with
+    other constitutional symptoms.... It could be sinusitis infection..... Take prophylactic
+    antibiotic like ciprofloxacin... More water taken.... Take soft and bland diet
+    for few days... Symptomatic management done with decongestant and steam inhalation.
+    Bena Chat Doctor.
+  total_length: 675
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: I seem to cry an awful lot. Sometimes I ll just cry every day and night for
+    no reason at all, or the slightest thing will make me upset. I m only 16 so I
+    guess some of it could be hormones but surely it shouldn t be this regular? I
+    m worried, what can I do?
+  medications:
+  - category: Psychotropics
+    name: Sertraline
+  output: Hi deceit can be due to depression and stress. Need to evaluate properly.
+    Low and sad mood is the key symptoms of depression. It can be treated with medicine
+    like combination of SSRI and benzodiazepine. In SSRI sertraline/ Escitalopram
+    will be useful. But before it, you will require proper evaluation and diagnosis.
+    So consult and get help. Still if you have a query then feel free to ask. Happy
+    to help you. Thank you.
+  total_length: 677
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Im not sure if I was bitten by a rat or just a scratch. i went to the doctor
+    and she injected anti-tetanus. She told me to got to the city doctor for anti
+    rabies. But Im not sure if the rat bite me or just scratch. Is it ok not to take
+    the anti rabies?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hi & Welcome to Chat Doctor. I appreciate your concern for the rat bite.
+    Although rats and mice are rarely infected with rabies, and their bites are not
+    known to transmit this disease to humans. However, once develops rabies is 100%
+    fatal, hence it is a safe practice to take the anti rabies vaccine along with
+    In. Tetanus toxic. The anti rabies vaccine should be taken on 0,3, 7, 14, and
+    28 days. Hope this answers your query.
+  total_length: 679
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: hi,for about a month i have been having a sharp pinching pain on the left
+    side of my chest (beside my breast and middle rib)  that last about 5 seconds
+    but usually when i burp it goes away. it is the only symptom i have i dont get
+    dizzy or anything like this. could it be gas related?
+  medications:
+  - category: Gastrointestinal
+    name: Pantoprazole
+  output: Hello, Whats your age? Most likely it is related to gastritis and acidity.
+    You avoid spicy, fatty, and oily food. Also, avoid heavy meals instead have multiple
+    small meals. Besides have some walk immediately after food. Try tab pantoprazole
+    before breakfast once a day for 2 weeks. If it persists after a week then get
+    one ECG done. Hope I have answered your query. Let me know if I can assist you
+    further.
+  total_length: 690
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: I had anti rabies vaccination in November. Yesterday while feeding a stray
+    pup got needle like prick sensation in my finger by the pups teeth . There was
+    absolutely no bleeding and no pain at all except the prick. Do I have to take
+    vaccination again?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hi and Welcome to Chat Doctor. I appreciate your concern for the dogs teeth
+    prick. Since you have already received anti rabies vaccines last November, you
+    need to take two booster doses of Anti rabies vaccine on days 0 and 3. Even though
+    there was no bleeding or pain at all, but the fact that the saliva of the biting
+    animal contains the sufficient amount of rabies virus, so you need to have protection
+    again. Hope this answers your query.
+  total_length: 691
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Cellulitis
+  input: My mother had breast cancer 10 years back. After surgery she got lymphedema
+    in hand. Yesterday she felt unbearable pain in her hand and her hand became red
+    and now she is suffering from fever. Probably this is due to infection. What should
+    we do right now?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Aspirin
+  output: Hello, He may need some blood examination like CBC, ESR, CRP and Doppler test. She needs a prescription
+    of a broad spectrum antibiotic. Meanwhile, you may give her an anti-inflammatory
+    analgesic like Tylenol or aspirin for relief.  Hope I have answered your question.
+    Let me know if I can assist you further.
+  total_length: 692
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: I was bit by my dog on the hand this morning around 6am and this evening
+    my hand is swollen and itchy. The dog left 2 puncture wounds that bled a little
+    bit. My dogs had her rabies shots. I dont know when my last tetnus shot was, maybe
+    10 years ago. Should I seek medical attention?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, As your pet dog has bitten you in the morning
+    and as by your history your pet is fully immunized against rabies. Rabies is 100%
+    fatal, but it is 100% preventable by proper and adequate treatment. I would suggest
+    you to follow1. Antirabies vaccine on days 0, 3, 7, 14 and 28.2. In TT, 0.5 ml
+    intramuscularly.3. Tab Augmenting, twice daily for 5 days.4. Oral antihistamines.
+    Thank you.
+  total_length: 696
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Cellulitis
+  input: mY HUSBANDS LEGS & FEET HAVE BEEN SWELLING REALLY BAD FOR ABOUT 2 TO 3 WEEKS.
+    THE DR. SENT HIM FOR A TEST FOR A CLOT THE GUY DIDN T SEE ONE BUT TOLD HIM HIS
+    LEG WAS REALLY FEVERED. NOW DR IS OFF WORK FOR THE WEEKEND & NO ANSWERS... wHAT
+    COULD THAT MEAN?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Ibuprofen
+  output: Welcome to Chat Doctor I have gone through your query and understand your
+    concern. That means his legs has raised temperature. It means he may be having
+    cellulitis. Treatment of it antibiotics, analgesic such as ibuprofen and be complex.
+    You can discuss with your doctor about it. Hope your query get answered. If you
+    have any clarification then don't hesitate to write to us. I will be happy to
+    help you. Wishing you a good health. Take care.
+  total_length: 696
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: my son bitten bour dog 2 years ago and was cure by giving anti rabbies IV,
+    today he was nail scatch w/ a clean 8months old dog but still didnt have the anti
+    rabbies vaccine,. do we still need to go to the dorctor now or the injction that
+    we have 2years ago is still valid ?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: HiT hank you for asking Chat Doctor. I have gone through your query. The
+    injection which is given two years before is not valid now. You have to take anti
+    rabies vaccine now also. Immunoglobulin won't be needed as it is domestic dog
+    and just scratch. Wash the area thoroughly with antiseptic soap and water and
+    approach your doctor for anti rabies vaccine. Hope this may help you. Let me know
+    if anything is not clear. Thanks.
+  total_length: 699
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: For a few days now I have been experiencing a warm feeling (like a rush)
+    in my abdomen while drinking hot coffee or other fluid (sometimes also when eating
+    hot food). It happens just after the sip is taken and lasts for a second or so.
+    Any idea what this could be?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hi, That can be initial stage of gastritis. The hot food could have damaged
+    the stomach mucosal lining to cause an ulcer, leading to your symptoms. Also,
+    presence of food increases acid production in the stomach, which irritates the
+    ulcer to cause the sensation of rush. I would suggest that you take a course of
+    PPI like omeprazole or pantoprazole, to allow the ulcers to heal, and till then
+    avoid hot foods. Hope, I have been helpful.
+  total_length: 700
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: I think that I am allergic to something, food wise, but I am not sure what
+    it is. The roof of my mouth gets smalls bumps and very itchy, and then my anus
+    gets red and itchy as well. Obviously its not something that I am comfortable
+    talking about it, because its gross. What could cause this?
+  medications:
+  - category: Antihistamines
+    name: Cetirizine
+  output: Thanks for your query, since you are giving history of these symptoms after
+    taking food it can be allergic reaction resulting in allergic dermatitis. Consult
+    an oral physician to rule out these symptoms from other conditions like erosive
+    lichen plans and licensed reaction...you can take cetirizine and topical steroids
+    for the oral lesions like triamcinolone acetone. Hope my answer will help you....take
+    care.
+  total_length: 702
+- diseases:
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: I went to a running camp and i was running 12 miles a day and i fell really
+    hard. Now my knees are sore and hurt when i run also when i bend down they hurt
+    and crack. I just noticed a small lump on my left kneecap it dosent hurt but i
+    can move it around. I was wondering what is wrong with my knees?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  output: Hello, As a first line management you can take analgesics like paracetamol
+    or diclofenac for pain relief. If symptoms persists better to consult an orthopaedician
+    and plan for an MRI scan. We have to rule out possible causes like arthritis.
+    Take absolute bed rest for few days. You can also apply ice packs for symptomatic
+    relief. Hope I have answered your query. Let me know if I can assist you further.
+  total_length: 703
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: My 18 yr old daughter takes tri sprintec to keep her period regular. She
+    also takes 100mg of sertraline and a daily vitamin. She just started college and
+    can not sleep at nght. Her psych. as advised she take melatonin to help with that.
+    Ok at 3mg? Will it hurt her?
+  medications:
+  - category: Psychotropics
+    name: Sertraline
+  output: Hi dear. I understand your concern. Sleep disturbances can be part of depression
+    and stress. Continue to take sertraline 100 mg and there is no problem with melatonin
+    also. No problem with 3 mg and it will help you to normalize her sleep. Melatonin
+    will help to restore natural sleep and do not have such side effect. You can take
+    it till her sleep will be normalized. Dose can be reduced gradually. Still have
+    a query then feel free to ask. Thank you.
+  total_length: 717
+- diseases:
+  - category: Cardiovascular System
+    name: Hypertension
+  input: My son had surgery for a deviated septum on Aug. 4th, 2010. He had an allergic
+    reaction to dilaudid and morphine (hives). Since his surgery he has developed
+    hypertension and is only 17 years old. I can think of nothing else to cause this
+    other than one or both of the drugs he was given. Could this be the likely cause?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Morphine
+  output: Hello, After going through your medical query I understand your concern
+    and would like to tell you that morphine is not a cause to develop hypertension
+    in your sons' case it can be most likely due to hereditary hypertension or anxiety.
+    If his BP is more than 140/90 then kindly consult a physician personally for proper
+    management. Hope I have answered your query. Let me know if I can assist you further.
+  total_length: 724
+- diseases:
+  - category: Autoimmune Diseases
+    name: Psoriasis
+  - category: Skin and Soft Tissue
+    name: Psoriasis
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: Hi, i have Psoriasis and it started small, but is spreading fast. i havent
+    tried anything for it yet. But it is always irritating my skin, and i think i
+    might be catching arthritis too. Everyone i have talked to who has it said there
+    doctors recommend Medical Marijuana? should i go for that too?
+  medications:
+  - category: Anticancer
+    name: Methotrexate
+  output: Hi, welcome to Chat Doctor, Psoriasis after long time affects joint and
+    known as psoriasis arthritis. There is nothing like medical marijuana which is
+    prescribed for psoriasis. I usually prescribe Tab methotrexate in weekly dose.
+    Super potent steroid mixed in salicylic acid and urea for local application. Emollient
+    for whole body application. All these need medical supervision and titration of
+    dose. Hope this is helpful. Thanks.
+  total_length: 728
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: Hello. I ve been experiencing chest pains for months now. Chest pain meaning
+    burning. Anything I eat like spicy food, triggers it. Did an xray and I was told
+    I m fine but I dont believe that because I m still experiencing the pain. What
+    can I do to help this?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Welcome to Chat Doctor, as per your query, you might be having gastritis
+    or peptic ulcer. Lower chest pain just below sternum is mostly due to gastritis/ulcer
+    and not lung problem. You can take antacids.  Chat Doctor.  Avoid spicy & oily
+    foods, smoking, alcohol. Eat healthy like raw fruits and vegetables.  If problem
+    persist You should visit a physician. In meanwhile, you could also take omeprazole
+    empty stomach in morning. Hope your query has been solved well soon.
+  total_length: 729
+- diseases:
+  - category: Infectious Diseases
+    name: Chickenpox
+  input: I am a 34 year old lady with chicken pox (day 3) and have only just noticed
+    spotting. My recent smear test 3 weeks ago was normal. My period is not due for
+    another 2 weeks. Can the chicken pox make me bleed if it is in the virginal area
+    or make my period come earlier?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Aspirin
+  output: Hello.welcome to Chat Doctor. I am Chat Doctor. I understand your concern.
+    The simple answer to your query is no chickenpox have nothing to do with menstrual
+    cycle. What treatment you took for the chickenpox? Just do not take aspirin for
+    fever because it can cause this type of spotting. Also chicken pox at this age
+    you should be cautious & consult physician for treatment. Any unusual symptom
+    just reports it to the doctor. I hope this will help you. Take care.
+  total_length: 731
+- diseases:
+  - category: Respiratory System
+    name: Asthma
+  input: My son is 1.5 years old, he often sufferes symptoms of allergy & asthema.
+    His doctor recommend myteka for 2 months. 1) I want to ask is it right to myteka
+    for so long period? 2) Can we give childern any medicine for quick relief of alery
+    like I take Xyzal if it gets severe?
+  medications:
+  - category: Antihistamines
+    name: Cetirizine
+  output: Meters (montelukast) is a good medicine and widely tolerated without complications.
+    It is a mast cell stabilizer and prevent the allergy and asthma from developing.
+    It can be taken safely for 2 months or beyond. If the child remains fine, you
+    can stop it and reinitiate it later if the symptoms return. The duration of therapy
+    depends on the severity of the symptoms. Quick relief with Rizal (levocetirizine),
+    an antihistamine, can be given without any worries.
+  total_length: 735
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: been having lower back issues since high school. I am 27 years old mother
+    of twin boys that are 3. When they were 10 months old I feel down the stairs and
+    since then my lower back and tail bone has been a real pain for me. What kind
+    of over the counter medications other then Advil. Aleeve, Tylenol will work?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hi, First find out the cause of having pain after so much time as there
+    is possibility of having some injury in spines, muscles, intervertebral discs
+    etc. Go for x-ray, CT scan to find out the cause. Treating the cause will give
+    complete cure.Meanwhile, you can take NSAID like Diclofenac, Ibuprofen, Tramadol
+    etc. Take with omeprazole or pantoprazole to avoid gastritis or hyper acidity.
+    Avoid long term use. Ok and take care.
+  total_length: 736
+- diseases:
+  - category: Genetic Disorders
+    name: Thalassemia
+  input: I have thallasemia minor and have been taking a baby aspirin for about a
+    yr. Many times I would get light headed if stood up quickly. I recently had to
+    stop the aspirin for minor skin surgery. I have not been light headed since stopping
+    the aspirin. Is there a connection I should be aware of being thalasemic and taking
+    aspirin?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Aspirin
+  output: Dear I read your scenario. It's not good to take aspirin for minor headache
+    because there are other Chat Doctor.  Aspirin has antiplatelet activity which
+    can causes bleeding and further worse the thalassemia picture. So you should be
+    very careful about aspirin. Hope you will follow my suggestion, and you can ask
+    more question regarding this issue otherwise you should go near by doctor. Thanks
+    for asking.
+  total_length: 736
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Hello my dog locked my arm 9 hours ago and waggled it around just like i
+    was his toy and wondering what i should do its swollen and it feels cold also
+    cant lift boxes or coffee pots for my work and also the dog left barely no bite
+    mark or didnt go thru my skin what should i do ?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, Rabies is 100% fatal but it is100% preventable
+    by proper and adequate treatment. As you were locked by the dog which has lead
+    to some swelling in your body, but there is no bite marks in your body. According
+    to WHO Categories this is categories into Cat II. I would suggest you to follow1.
+    Wash the area thoroughly with soap and water.2. Take active immunization with
+    anti rabies vaccine on days 0, 3, 7, 14 and 28. Thank you.
+  total_length: 736
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: hello, while traveling in thailand i was bitten by a dog that could possibly
+    have had rabies (not know) i recived the first dose of the vaccine but was in
+    a remote area and have missed the 3day and 7 day after shot.. is the first shot
+    enouth to stop me from getting it or should i get to a hospital asap?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, Rabies is 100% fatal but 100% preventable
+    by proper and adequate treatment. As you were bitten by suspected rabid dog for
+    which you have taken only one dose OS antirabies vaccine. As I have explained
+    earlier rabies cannot be cured, but it can be preventable inadequate and improper
+    treatment may lead to rabies. I would suggest you to take the complete course
+    of treatment as early as possible. Thank you.
+  total_length: 740
+- diseases:
+  - category: Digestive System
+    name: Gastroenteritis
+  input: I have been tired for the past 4 days along with lower abdominal cramping
+    and lower back pain. Yesterday I got realty weak in the legs. Today when I went
+    to the bathroom I had a dime sized ball of discharge in the toilet. My question
+    is what could these symptoms mean?
+  medications:
+  - category: Antibiotics
+    name: Metronidazole
+  output: Hi. Thanks for your query and an elucidated history. Hi these all symptoms
+    are suggestive of enterocolitis a form of gastroenteritis, where the intestines
+    are badly inflamed. A proper course of antibiotic, metronidazole and supportive
+    medicines like anti-spasmodic medicines and probiotics can help you alleviate
+    all the symptoms. If there is no relief within a few days go for all the blood/
+    urine/ stool tests and ultrasonography and colonoscopy if your Doctor feels so.
+  total_length: 740
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Shingles
+  input: I have been diagnosed with shingles, just have itching right now. But the
+    lesions seem to be spreading up my back and down my leg, not typical of the dermatone
+    location. Most of the outbreak is on just one side of my body around the waist.
+    Could I get a mild case of chicken pox from the shingles?
+  medications:
+  - category: Antivirals
+    name: Acyclovir
+  output: Hi, If you have had chicken pox in the past you can not develop that infection
+    again, it causes long life immunity. Because you are having widespread shingles
+    you will need to probably take some oral antiviral like acyclovir to help it heal
+    quicker. You will need a visit with your doctor to confirm this diagnosis and
+    take the prescription with acyclovir if it is needed. Hope I have answered your
+    query. Let me know if I can assist you further.
+  total_length: 743
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: Im female, mid 60s and bipolar.  Looking for some of the more recent mood
+    stabilizers that have come out in the last few years that might have fewer side
+    effects.  Im  currently on Depakote but fighting depression.  Hoping to suggest
+    one of the newer drugs the next time I see my doctor.  Any suggestions?
+  medications:
+  - category: Psychotropics
+    name: Lithium
+  output: Welcome to Chat Doctor in my opinion Separate consist of Sodium valproate,
+    and it is the best choice considering your age. It is to prevent fluctuations
+    in your mood. Since now, you're having current episode depression an antidepressant
+    can be added to help you to fight it Till date Divalproex Sodium and lithium both
+    are best for Bad so for now stick to separate and consult psychiatrist for depression
+    hope this helpsRegards Chat Doctor.
+  total_length: 745
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: i was bitten by a house dog on my leg yesturday.i went to de doc.and he gave
+    me the initial treatment and send back to home.today i have developed allergic
+    reaction and noticed some rashes(kind of little pimples) on my back and forhead.is
+    this something i should worry about?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello. Thanks for writing to Chat Doctor. I read and understand your question
+    very well. I try my best to explain you. As you have dog bite on leg, and you
+    should get an initial treatment. I suggest you to take anti rabies vaccine for
+    this. Also do regular Chat Doctor.  I suggest taking Tab. Cetirizine for your
+    allergic reaction. I advise you to consult a good surgeon for this and take full
+    treatment for this. I hope my advice will help you a lot. Thanks and Regards.
+  total_length: 746
+- diseases:
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: hello my name is Mickey and i am a white male about to turn 58 yrs old and
+    my joints in my back feel like they need to be poped or adjusted a burning type
+    feeling and i can feel them move around when i try to twist to get releif. what
+    can i take otc to releave some of this disconfort?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Pregabalin
+  output: Hello, Burning sensation and pain in the joint may be due to arthritis or
+    spondylosis with nerve compression or muscle spasm. Until examination is done
+    it is difficult to say what it is. Use tablet pregabalin 75 mg once a day for
+    five days. If necessary take calcium also orally. If no improvement please consult
+    with your orthopedic he will examine and treat you accordingly. Take care. Hope
+    I have answered your question. Let me know if I can assist you further.
+  total_length: 749
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: Hi, My question is I am a 30 year old male and have been having spasms in
+    chest and sometimes throughout my arms when I am lying down or standing. My primary
+    care doctor seems to think that it can be a related to something neurological.
+    Can you please advise?
+  medications:
+  - category: Psychotropics
+    name: Risperidone
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hello. Neurological problem is less likely but can be ruled out only by
+    doing necessary investigations. I would like to know if you have a habit of smoking
+    or Chat Doctor. . It can be simply due to severe gastritis, but other important
+    causes have to be ruled out by above said investigations. If that is the case
+    taking omeprazole + risperidone along with sucralfate syrup will solve the problem
+    in most of the cases. If you have any previous investigation reports mail them
+    to me. Good day.
+  total_length: 751
+- diseases:
+  - category: Respiratory System
+    name: Bronchitis
+  - category: Cancer-related
+    name: Lung cancer
+  input: I ve had increased weakness over the past year. For the last 10 weeks I ve
+    had SOB. Am better after 6 doses of Azithromycin 250 mg. I still have a wet cough.
+    Hav had exposure to asbestos in 2003. Should I get a chest xray or blood work
+    for CA diagnosis?
+  medications:
+  - category: Antibiotics
+    name: Azithromycin
+  output: Thanks for your question on Chat Doctor. I can understand your concern.You
+    are having chronic cough and shortness of breath which is not fully improved with
+    azithromycin. So we should definitely rule out lung infection, bronchitis and
+    lung cancer (exposure with asbestos). So consult pulmonologist and get done clinical
+    examination of respiratory system, chest x-ray and PFT (Pulmonary Function Test).
+    Hope I have solved your query. I will be happy to help you further. Wish you good
+    health. Thanks.
+  total_length: 752
+- diseases:
+  - category: Autoimmune Diseases
+    name: Psoriasis
+  - category: Skin and Soft Tissue
+    name: Psoriasis
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: sir am suffering with scalp psyorisis and joint psyorisis last from 10 yrs
+    my age is 22..if am wrking hard in gym then my psyrisis wnt cme if i stopd wrkout
+    then its suuddnly affecting me..my doctor only prescribd saltopic m and salsia
+    kt sampo for scalp...can giv me sme suggestion?
+  medications:
+  - category: Anticancer
+    name: Methotrexate
+  output: Hi, You said you suffer from psoriasis. It is on scalp and there is involvement
+    of joints also...i.e. psoriasis arthritis. I think methotrexate in low dose.15
+    mg weekly in three decided doses of 5 mg. would be of great help for psoriasis
+    arthritis. Lotion of steroid with salicylic acid may be applied on the scalp daily
+    at night. And cleanse the scalp with tar containing shampoo. Have patience. You
+    may be benefitted after few months. I hope you got my answer. Thanks.
+  total_length: 753
+- diseases:
+  - category: Infectious Diseases
+    name: Tetanus
+  input: I had a tetanus shot on 08/10/2012 (nine days ago) in my left shoulder and
+    it still hurts too much to lift anything more than five lbs. My right hand has
+    a boxers fracture so my left hand is all I have at the moment. Is a tetanus shot
+    supposed to hurt this long?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  output: Hello, An intramuscular injection like tetanus can cause pain for two days
+    after injection. However, delayed presentation and long-lasting pain is not common.
+    As a first-line management, you can take over the counter analgesics like diclofenac
+    for pain relief. Apply warm compression for symptomatic relief. If symptoms persist
+    better to consult a general surgeon and plan for an ultrasound scan. Hope I have
+    answered your query. Let me know if I can assist you further. Take care Chat Doctor.
+  total_length: 755
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: I am taking Rabipur injection against street dog bite on  09.04.2011 and
+    I am to go to Chennai  i.e.32 hrs train journey.  What precautions should be taken
+    on (1) Diet-whether veg. food or non-veg. food should be taken? (2) whether can
+    come out in noon of summer?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: HiT hank you for asking Chat Doctor. I have gone through your query. There
+    are no restrictions in food or lifestyle when taking Raipur (antirabies prophylaxis)
+    or after that. You can have whatever food you like vegetarian or non-vegetarian.
+    Physicians usually tell avoiding alcohol and smoking just for health of patients.
+    But this is also not related to antirabies vaccine, actually. You can come out
+    in noon during summer also. Hope this may help you. Let me know if anything not
+    clearThanks.
+  total_length: 757
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Hi Doc.,Im Cris. I was scrathced by a cat in my legs last June and completed
+    my vaccinne until the month of July..This month of september i was scrathced again
+    by a different cat, on my shoilder bcoz it jmped on me.DO I NEED TO TAKE ANOTHER
+    SET OF VACCINE???
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, Cat is a known reservoir of rabies virus
+    and can transmit rabies by biting. Rabies is a 100% fatal disease but 100% preventable
+    by proper and adequate treatment. As you were bitten by a cat previously for which
+    you have taken complete shots of anti rabies vaccine. As you were scratched by
+    the cat once again, according to WHO categories you will be categorized into Re-Exposures.
+    Re_exposure should receive two shots of anti rabies vaccine on days 0 and 3. Thank
+    you.
+  total_length: 757
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: A large dog bit my foot yesterday. The bite caused very minimal superficial
+    damage to my skin, but when I touch a spot on the arch of my foot it causes a
+    shock of pain and I have discomfort when I go up onto the ball of my foot while
+    walking. Any ideas as to what might be wrong?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hi thanks for asking question. You have superficial dog bite at foot. Your
+    skin somewhat get damaged and superficial nerves injury, so you definitely feel
+    pain. I advise you to clean bite area with soap and eater. Then apply sterile
+    bandage over it. Apply topical antibiotic cream over affected area to prevent
+    infection. If source of dog or its status not known then better to take antirabies
+    vaccine. I hope I have solved your query. Take healthy diet and more fruits.Don't
+    worry .
+  total_length: 762
+- diseases:
+  - category: Respiratory System
+    name: Bronchitis
+  input: Do allergies cause coughing? I had a bad cough all winter, and it went away
+    for a couple months when the weather got warmer. It just started again since the
+    weather has gotten very hot (90 degrees) and rainy. Is there a cough medicine
+    for coughs due to allergies?
+  medications:
+  - category: Antihistamines
+    name: Fexofenadine
+  output: Thanks for your question on Chat Doctor. I can understand your concern.
+    You are having seasonal bronchitis. It is commonly seen in winters and monsoons.
+    So you should take combination of antihistamine (levocetrizine or fexofenadine)
+    and anti-allergic (montelukast) 1 week before starting of winter and stop once
+    winter is over. This combination should be taken once a day at night before going
+    to sleep. Hope I have solved your query. I will be happy to help you further.
+    Wish you good health. Thanks.
+  total_length: 764
+- diseases:
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: I have a moderate size knee joint effusion and diffuse high grade partial
+    thickness chondral loss of medial patellar facet, patellar ridge and central femoral
+    trochlea.  Can this be repaired with something other than surgery or is arthoscopic
+    possible?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  output: Osteoarthritis can be managed conservatively also by taking Glucosamine,
+    installed, diclofenac meds. Wearing knee brace and hot fomentation and application
+    of Voltaren gel. If degenerative disease has advanced, open surgical debridement
+    is preferable to arthroscopic as wider exposure and accessibility is made possible.
+    If age is above 55 years, a partial or total knee replacement may be done. Patel
+    KO femoral arthritis can be better managed conservatively or by patellectomy and
+    dedication of qua Chat Doctor.
+  total_length: 765
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: I feel a sharp pain in the middle of my chest and the feeling i may need
+    to throw up. this has happen about 5 or 6 times, normally i just put a heating
+    pad over the spot where i feel the pain and after a while it goes away, but this
+    time its not. is this a bad thing?
+  medications:
+  - category: Gastrointestinal
+    name: Pantoprazole
+  output: Thanks for your question on Chat Doctor. I can understand your concern.
+    By your history and description, possibility of acute gastritis due to hyperacidity
+    is more likely. So take pantoprazole and levosulperide combination on empty stomach
+    twice daily. Avoid stress and tension, be relaxed and calm. Avoid hot and spicy
+    food. Go for walking after meals.Don't worry, you will be alright with all these.
+    Hope I have solved your query. I will be happy to help you further. Wish you good
+    health. Thanks.
+  total_length: 766
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: My daughter is 14 years old. For the past week she have been having back
+    pains as well as a stomach ache, headache. Also shes weak and nauseous with a
+    sore throat. What could be wrong with her? Is there anything specific I can do
+    to help her feel better? Is there anything specific she should eat?
+  medications:
+  - category: Psychotropics
+    name: Risperidone
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: HiT hank you for asking Chat Doctor. I have gone through your query. Your
+    daughters' problem can be due to gastritis. It gives nausea, headache and even
+    pain due to constipation. In such case proton pump inhibitor therapy like omeprazole
+    and anti-emetic risperidone for the 1 to 2 weeks will be helpful. I also recommend
+    worm eradication in such cases. She should also eat proper food at proper time.
+    Hope this may help you. Let me know if you have any further queries.
+  total_length: 766
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: Hi, I ve been sick for the past week with a bad cough.. I ve taken 3 different
+    type of medicine and have a lot of cough drops.. I ve noticed my saliva and my
+    lips are getting sticky.. Could it be all the medication? I also wake up in the
+    morning with white foamy saliva.. (I suffer from extreme anxiety and a bit of
+    depression) can this be a cause?
+  medications:
+  - category: Antibiotics
+    name: Azithromycin
+  output: His understand your concern. Anxiety and depression are due to physical
+    illness. Treatment of depression and anxiety usually not require. It will improve
+    with your physical condition. Sticky lips are due to mucous secretion as part
+    of cough expectorant. This condition can be treated with antibiotic like azithromycin
+    or levofloxacin along with cough syrup. Take proper treatment and get well shorthand
+    you. Take care.
+  total_length: 766
+- diseases:
+  - category: Infectious Diseases
+    name: Malaria
+  input: i feel so sick. i have fever, head ache nausea. this started on tuesday.
+    yesterday and today i woke up feeling good. But today after the gym as soon as
+    i got back home the fever hit me all over again. this time hard. my temp was 102.3
+    and i feel nausea again. is this the flu?
+  medications:
+  - category: Gastrointestinal
+    name: Pantoprazole
+  output: Hi, dairy have gone through your question. I can understand your concern.
+    Your fever, headache and nausea can be due to flu, malaria or typhoid.  You should
+    go for complete blood count, test for malaria antigen and tidal test. Then you
+    should take treatment accordingly.  Till that you can take paracetamol and pantoprazole
+    for symptomatic treatment. Hope I have answered your question, if you have doubt
+    then I will be happy to answer. Thanks for using Chat Doctor. Wish you a very
+    good health.
+  total_length: 771
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Hi, my 5 year old daughter has been bitten by a dog and has now received
+    a Tetanus and Rabies vaccine.  The dogs records is not up to date and my daughter
+    has to go for more injections after this.  What can we expect after she has had
+    these injections and is there any cause for worry?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hi, I do care for your concern. Initially having a tetanus shot, and rabies
+    vaccine following a dog bite is more effective and records show excellent result,
+    so need not worry. It is advisable to follow the dog up to ten days following
+    the bite, to observe any rabid changes in dog. If nothing happens, need not worry
+    your child is absolutely safe. Follow the vaccination schedule correctly. Hope
+    I have answered your question. If you have any further questions I will be happy
+    to help.
+  total_length: 771
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: thank you for your time. I am suffering with a bout of depression and have
+    been for just over three months. I have been prescribed gabapentin for my anxiety.
+    I have been doing some reading and do not see anything about the drug and my condition.
+    is it ok to take?
+  medications:
+  - category: Psychotropics
+    name: Sertraline
+  output: Hi dear I had gone through your query. Gabapentine is useful for anxiety
+    but it won't be indicated in depression. Depression requires proper psychological
+    evaluation and assessment. It can be treated with medicine like combination of
+    SSRI and benzodiazepine. In SSRI sertraline / Escitalopram / paroxetine will help.
+    Benzodiazapine like lorazepam and clonazepam will be useful in anxiety also. Psychological
+    counselling and supportive psychotherapy will be useful. Consult psychiatrist
+    and get help. Thank you.
+  total_length: 773
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: I have an itchy rash under both my armpits for about 2 months now. I have
+    tried changing my deodrant and wearing loose clothing but nothing is work. I wash
+    reguarly so its definitely not that. I am now very fatigue and tired with really
+    bad headaches, which makes my eyes feel puffy. I am also vomiting too. Just need
+    some advice on what to do really?
+  medications:
+  - category: Antihistamines
+    name: Cetirizine
+  output: Hi, Itching in maxilla may be due to either candidiasis or irritant/ allergic
+    contact dermatitis. Perspiration may increase the itching. Take antihistamines
+    like levocetirizine. Clotrimazole dusting powder may be sprinkled in maxillae.
+    Avoid deodorant and soap bath. You may use detail liq. For bath. For other complaints
+    you consult physician. He may go for blood tests for the diagnosis. I hope you
+    got my answer. Thanks.
+  total_length: 774
+- diseases:
+  - category: Respiratory System
+    name: Pneumonia
+  - category: Infectious Diseases
+    name: Pneumonia
+  input: 2weeks ago I started zpak for sinus infection. 4days after last pill I was
+    put on 2nd zpack for still blowing green mucous and ill feeling. Today I m on
+    day 3 of 2nd pack and still coughing green, chills, and tight chest.should I worry
+    or wait to finish second round?
+  medications:
+  - category: Antibiotics
+    name: Azithromycin
+  output: Thanks for your question on Chat Doctor. I can understand your concern.
+    Yes, you should definitely consult pulmonologist and rule out lower respiratory
+    tract infection (LETI - pneumonia). Your symptoms (brown sputum, chest tightness)
+    are commonly seen with pneumonia. Your symptoms are not improving after 2nd round
+    of azithromycin (z pack). So get done chest x-ray. Chest x-ray is must for the
+    diagnosis of pneumonia. You may need higher antibiotics, bucolic and expectorant
+    (N acetyl cysteine) Chat Doctor.
+  total_length: 775
+- diseases:
+  - category: Nervous System
+    name: Epilepsy
+  input: My 12 year old daughter has mild autism and epilepsy. She has been complaining
+    of abdominal discomfort and headaches. This evening I noticed she has bruising
+    along her spine starting at the base and goes about six inches up is this something
+    I should be concerned about?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  - category: Cardiovascular
+    name: Heparin
+  - category: Topical
+    name: Diclofenac Gel
+  output: Thank you for following up. Bruising is usually result of hit due her epilepsy
+    attack or other causes. She has lots of bruising that's why I suggest her blood
+    vessels are weak and easy injured. In addition, we can check blood test and plat
+    elates with clotting for excluding of some hematological diseases. For speedy
+    disappearing of bruising you can apply small amounts heparin ointment, for example-
+    tomophobe, if she complains a pain then apply diclofenac gel for relief the best
+    Be healthy! Chat Doctor.
+  total_length: 777
+- diseases:
+  - category: Respiratory System
+    name: Bronchitis
+  input: Quick question. I m prone to Bronchitis-in fact I have it right now (taking
+    Cephalexen for it), and I m scheduled to have surgery for my deviated septum in
+    a few weeks. The Bronchitis has been with me for 3 weeks and doesn t seem to want
+    to go away . Should I call my doc and reschedule?
+  medications:
+  - category: Antibiotics
+    name: Cephalexin
+  output: You are suffering from bronchitis for 3 weeks and already on cephalexin.
+    If your surgery is a few weeks away, then hopefully your current condition will
+    improve by then and rescheduling by only a prediction might not be a smart choice.
+    You can wait 5-7 days more to watch response of current therapy and if not controlled,
+    contact your physician for changes of antibiotic therapy. If still not improved,
+    then you can think about reschedule your surgery. Best wishes for your quick recovery.
+  total_length: 777
+- diseases:
+  - category: Infectious Diseases
+    name: Tetanus
+  input: Hi, may I answer your health queries right now ?  Please type your query
+    here...My wife received a tetanus shot 1 week ago and her initial reactions of
+    redness and swelling and pain in her injection have changed and seem to be improving.  Should
+    she take other precautions?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Ibuprofen
+  output: Hi, Thanks for posting in Chat Doctor. It appears from your description
+    that your wife has got a reaction due to taking of injection tetanus toxic. If
+    you see pain and redness at the site, she can apply ice pack to reduce the inflammation.
+    She can take anti-inflammatory and analgesic like Ibuprofen and Paracetamol combination,
+    twice a day after food. If she is pregnant, she should avoid ibuprofen has to
+    be avoided and only paracetamol needs to be taken. Hope the information provided
+    would be useful.
+  total_length: 777
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Acne
+  input: I need to go to a dermatologist regarding my acne and even tho it s not really
+    bad I m afraid she will proscribe me with some acne pills. I m already taking
+    antibiotics for my acne and I m able to swallow them because they re tiny like
+    the size of the pill tablet. So I m afraid the tdermatologist will give me a massive
+    pill to take??? Are acne pills usually big?
+  medications:
+  - category: Antibiotics
+    name: Doxycycline
+  output: Hi, If you have grade4 acne it is better to take oral medications. Generally
+    all the antiacne pills are not big except for doxycycline and Minocycline. You
+    can start on oral Acutret20mg for a month along with C. Evion 600\u00a0mg and
+    topical Lilac by night. After doing Lipid profile and liver function test with
+    strict dual contraceptive methods. Do get the tests done and report to me before
+    starting treatment.
+  total_length: 777
+- diseases:
+  - category: Musculoskeletal System
+    name: Arthritis
+  input: I have had posterior knee pain since April, it s pretty uncomfortable. I
+    can squat or bring in my leg with it all the way flexed if that makes sense. I
+    was working out when it started to hurt. So far MRI has come up clear for my knee
+    and x-Rays are fine. Two orthopedist and still have no idea???
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Ibuprofen
+  output: Welcome to Chat Doctor I have gone through your query and understand your
+    concern. You are likely to be having osteoarthritis of knee joint. You are likely
+    to get benefitted by Diapering and glucosamine. Qua Chat Doctor.  You can take
+    analgesic such as ibuprofen for pain relief. You can discuss with your doctor
+    about it. Hope your query get answered. If you have any clarification then don't
+    hesitate to write to us. I will be happy to help you. Wishing you a good health.
+    Take care.
+  total_length: 781
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Well, I also have a dog that was just vaccinated last year. Last saturday
+    a girl of 5 years old was bitten by my dog?She got one shot of vaccination for
+    anti-rabbies and one shot of anti-tetanous.  The doctor said if my dog live after
+    the 14 days observation, she doesnt need to be vaccinated. Will she needs to continue
+    the vaccination?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello. Welcome to Chat Doctor, As your pet dog which was fully immunized
+    against the rabies, and now it has bitten a 5-year-old girl. Rabies is 100% fatal,
+    but it is 100% preventable with proper and adequate treatment. She should be given
+    at least three doses of Antirabies vaccine on days 0, 3 and 7. If the dog is healthy
+    after 10 days of bite nothing is required after that. In addition to Antirabies
+    vaccine In TT should be taken. Thank you.
+  total_length: 782
+- diseases:
+  - category: Endocrine System
+    name: Diabetes mellitus
+  input: my father is diabetic and hypertensive. He is taking tripride, olmezest AM,
+    and minipress XL for its treatment. since few months he has pitting edema over
+    both legs below ankle. is this edema is sideeffect of these drugs. what shall
+    i do now? do i have to change the drug?
+  medications:
+  - category: Diabetes
+    name: Metformin
+  output: Hi, Yes, Trip ride is associated with edema of the legs. Trip ride contains
+    glimepiride, metformin, and pioglitazone and commonly prescribed for the treatment
+    of diabetes mellitus. Pioglitazone is known to cause edema of the limbs, thinning
+    of the bones, upper respiratory tract infection, and headache. You should consult
+    your fathers doctor for an alternate effective but a safer combination of medicines
+    to control his blood sugar. Hope I have answered your question. Let me know if
+    I can assist you further.
+  total_length: 783
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: hi i am a 63 year old female and was bitten by a 4 to six month old puppy.
+    i was injected with rabipur for 3 doses already.the puppy is okay eats well sleep
+    well but i became worried because i had fever last night with no headache and
+    cough, are these early signs of rabies infection?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: HelloWelcome to Chat Doctor, As you were bitten by pet puppy for which you
+    have been advised antirabies vaccine. I hope you have been advised five doses
+    of vaccine on days 0, 3, 7, 14 and 28. As you have taken three doses of vaccine
+    and the puppy is healthy. Nothing to worry the symptoms of fever, cough and headache
+    is may be due to other infection in the body.  As the puppy is normal and not
+    having any symptoms of rabies your symptoms is may be due to some other infection
+    in the body. Thank you.
+  total_length: 785
+- diseases:
+  - category: Respiratory System
+    name: Asthma
+  input: my 11 month old baby has a cough and was prescribed sabutamol. she was also
+    given an inhale which is to be sprayed in her face through a styrofoam cup. she
+    still coughs alot after 5 days of medication and brings up a bit of food/tea when
+    coughing.. what do i do?
+  medications:
+  - category: Antibiotics
+    name: Erythromycin
+  output: Hi, Thanks and welcome to Chat Doctor. Couh since 5 days is really a matter
+    of concern. Your history suggests that he may be suffering from spasmodic Cough
+    due to asthma or whooping cough. Sabutamol through inhaler or nebulization may
+    be continued. You may add steroids either orally or by inhalation. An antibiotic
+    like erythromycin may help in case of whooping cough. Usually it takes a week
+    to 10 days for relief. Hope this reply is OK for you. Please feel free to ask
+    further queries if any. Chat Doctor. V. Subrahmanyam.
+  total_length: 787
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: hello my 2 year old son has spots all round his bum area and come down the
+    inside of the top if his thighs. its dont look like nappy rash, because hes had
+    that and its never looked like this. the spots are raised and bumpy, a bit like
+    chicken pox but without the heads. what do you think it is?
+  medications:
+  - category: Topical
+    name: Calamine Lotion
+  output: Hi, Is he having any other symptoms like fever? Are the lesions itchy? If
+    no fever, raised lesions which are not fluid filled can suggest an urticaria (will
+    be itchy), a contact dermatitis or a purpura. Urticaria will respond to antihistamines,
+    calamine lotion and occasionally steroids. Purpura need further evaluation to
+    rule out conditions like HSP (Henoch-Schonlein purpura). Kindly show it to your
+    pediatrician. Hope I have answered your question. Let me know if I can assist
+    you further.
+  total_length: 787
+- diseases:
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: my penis and balls have been itching like crazy.. there are two spots that
+    almost look like poison oak or ivy but its winter so i dont think thats it. i
+    know its not an std bc ive been with my current girlfriend for 10 months now and
+    the last time a had sex before her t was about 2 years ago. is it jock itch? what
+    can i do to make it stop itching?
+  medications:
+  - category: Topical
+    name: Calamine Lotion
+  output: Hii.welcome to our site.my opinion is that, you are having irritant dermatitis.1.maintain
+    good hygiene in your pubic area.2.don't scratch the area often. Because it may
+    worsen the condition.3.shave your pubic hair often.it will reduce the risk of
+    infection.4.apply calamine lotion over the area twice daily for 7 days.5.take
+    levocetrizine tablets twice daily for 7 days to control itching. Thank you. Hope
+    my answer would have helped you.
+  total_length: 787
+- diseases:
+  - category: Respiratory System
+    name: Asthma
+  - category: Skin and Soft Tissue
+    name: Dermatitis
+  input: Hi, I m a 24 yr old female. For the last few days I ve woken with an itchy
+    rash on the front of both legs.. It has been disappearing by lunchtime but today
+    there are more spots! I have just finished a week course of amoxicillin and a
+    steroid based inhaler for a chest infection. I am also asthmatic. Any ideas what
+    the rash could be? Should I be concerned?
+  medications:
+  - category: Antihistamines
+    name: Cetirizine
+  output: Hi, It seems that probably you may be having atomic dermatitis. . As you
+    gave history of asthma. Kindly consult the dermatologist for the perfect diagnosis
+    and proper treatment. Antihistaminics like levocetirizine and steroid in tapering
+    dose may be taken. Apply mild steroid cream on the affected areas. Avoid soap
+    bath. Avoid contact with suspected allergens. Avoid stress and anxiety. I hope
+    this would help you. Thanks. Chat Doctor.
+  total_length: 792
+- diseases:
+  - category: Cardiovascular System
+    name: Hypertension
+  input: I am 52 and postmenopausal 2.5 yrs. now. I recently had an MRI of the brain
+    and was found to have vascular changes in the brain and was reported to have mild
+    to moderate microvascular disease and was put on a 325 mg. Bayer aspirin daily.
+    I am overweight and going to see a dietician and have joined a gym to help out
+    on my part. What does or can this diagnosis mean for me?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Aspirin
+  output: Hello, I would explain that these changes are usually related to arterial
+    hypertension, obesity, diabetes or dyslipidemia. For this reason, I agree with
+    your doctor on trying to lose some weight, taking regularly aspirin and try to
+    maintain normal blood pressure values. This will help stop the progression of
+    such changes. Hope I have answered your query. Let me know if I can assist you
+    further. Wish you good health.
+  total_length: 792
+- diseases:
+  - category: Respiratory System
+    name: Pneumonia
+  - category: Infectious Diseases
+    name: Pneumonia
+  input: I had a stomach virus a week ago.  A few days after I had pain around my
+    ribs like maybe I was sore from throwing up so much.  Since then, the pain is
+    different.  It still hurts in my midsection, most especially when I take a deep
+    breath.  Could this maybe be bacterial?  Perhaps I need an antibiotic?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Ibuprofen
+  output: Hello. Thanks for writing to Chat Doctor. I read and understand your question
+    very well. I try my level bet to explain you. As you have pain while breathing,
+    it may due to rib infection, pneumonia, obstructive disease, or it may be due
+    to injury to your ribs. I suggest you take X-ray of chest AP and Lateral view
+    to rule out causes. Also advise taking ibuprofen for pain. If symptom persist
+    than consult a good physician. I hope my advice will help you a lot. Thanks and
+    Regards. Chat Doctor.
+  total_length: 794
+- diseases:
+  - category: Respiratory System
+    name: Pulmonary embolism
+  input: I was recently diagnosed with a small pulmonary embolism in my left lung
+    , the doctor gave me a shot in my stomach and I can t remember the name of the
+    medicine that was in the shot. All I remember is that it began with an L . Can
+    you shed some light on this?
+  medications:
+  - category: Cardiovascular
+    name: Heparin
+  output: Hello Thank you for trusting Chat Doctor Your suffering from pulmonary embolism??
+    What risk factors you have??  Your doctor may be given low molecular weight heparin.
+    Then you can continue tab. Warfarin mostly for 6\u00a0months. INR should maintain
+    between 2-3. Other tests you may need. Doppler of lower limbs. Pt /INR Protein
+    C and S Factor 5leiden mutation Anti thrombi 3levelEcho and ECG for cardiac morphology
+    and functioning. D-dimer. Please consult your doctor he may advise correct dose
+    of tablets depending on your blood tests.
+  total_length: 795
+- diseases:
+  - category: Infectious Diseases
+    name: Tetanus
+  input: allergic to wasp stings got stung about 45 minutes ago on right hand.  Have
+    lymphedema in that arm from positive lymph node identified during breast cancer
+    surgery 2009.  What should I be aware of?  apprx 1995 stung on same side of hand
+    and had to go to emergency room.  Site is swelling and itching.  What should I
+    do?
+  medications:
+  - category: Antihistamines
+    name: Cetirizine
+  output: Hello, Welcome to Chat Doctor, You can wash with baking soda which neutralize
+    the acid content released by wasp. Cleaning underwater helps in washing out the
+    content. All you have to do is take an in tetanus toxic injection and antihistamines
+    like cetirizine and painkiller like paracetamol if pain is there. Visit the emergency
+    room if you develop any of the following symptoms.-severe itching/pain-rashes
+    all over the body -if you are not sure that stinger is out. Thank you.
+  total_length: 796
+- diseases:
+  - category: Cancer-related
+    name: Breast cancer
+  input: MY MOM FINISHED TEAATMENT FOR HER BREAST CANCER 3 MONTHS AGO / CHEMO / RADIO
+    / HERCEPTIN - NOW SHE IS ON TAMOXIFENSHE HAS A CHRONIC DRY COUGH AND ITCHING IN
+    HER THROAT THAT COMES AND GOES ? IT DEVELOPED SOON AFTER MASTECTOMY WHAT WOULD
+    BE THE CAUSE OF THIS ?
+  medications:
+  - category: Anticancer
+    name: Tamoxifen
+  output: Hi, Dear,Thanks for the query to Chat Doctor App.I have gone through your
+    query. In my opinion there are remote chances of coughing, which may indicate
+    complications of Tamoxifen. Consult your chemo-doctor. I would advise urgent basis-Chest
+    X-ray would resolve any new issue cropping up tamoxifen-pulmonary thromboembolic
+    complications and any metastatic growth with breast cancer. In this scenario-I
+    would stop the Tamoxifen-unless the risk of the complication of tamoxifen or resistance
+    to tamoxifen is ruled out. Thnks. Wellcome again.
+  total_length: 796
+- diseases:
+  - category: Cardiovascular System
+    name: Atrial fibrillation
+  input: I have recently had a stroke and was diagniased with an atrial afib. I was
+    put on warfarin for a week and then taken off it as it was deemed too risky as
+    i also have a history of nose bleeds. Today I have an inr of 1.3. What does this
+    mean? Do i need to see my gp?
+  medications:
+  - category: Cardiovascular
+    name: Warfarin
+  output: Hello, Thanks for using Chat Doctor. I have gone through your query. Basically
+    atrial fibrillation needs control of heart rate and anticoagulants. You INR of
+    1.3 is a bit on lower side as far as your case is concerned.First you must establish
+    cause of nasal bleed. If there is any local cause, it should be tackled by an
+    ENT surgeon. If it was due to prolonged INR due to warfarin You should restart
+    warfarin with a lower dose and maintain INR around 2.0.for heart rate control
+    you may need beta blockers, my best wishes Chat Doctor.
+  total_length: 797
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: I had a colposcopy done yesterday after finding out that I have HPV type
+    16. After the biopsy, he told me I would possibly feel some cramping, which I
+    did. But when I got home after having supper, I threw it all up. I just got to
+    work this morning, and Ive been in the bathroom twice with dry heaves. Whats going
+    on?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hello, Welcoome to the Chat Doctor. Brief answer.HPV 16 either causes no
+    symptoms or genital warts, throwing up could be because of gastritis or anxiety.
+    Detailed answer. Mostly it does not cause symptoms, but silently it can be precancerous,
+    and also causes genital and anal warts. So regular check up is necessary. Throwing
+    up could be because of Gastric infection or anxiety or stress. For that take a
+    light food, and you may have tabbed.omeprazole 20 mg before meal. Chat Doctor.
+  total_length: 799
+- diseases:
+  - category: Mental Health Disorders
+    name: Depression
+  input: I get a sinking feeling in my chest every night. I believe it may have to
+    do with emotions more than anything else. But just feeling very low, heavy hearted,
+    and alone. This has been happening for as long as I can remember. I would like
+    to get rid of it. Is it at all a medical condition?
+  medications:
+  - category: Psychotropics
+    name: Sertraline
+  output: Hi, It is quite possible that you're having the symptoms you have mentioned
+    because of psychological conditions. You might be suffering from depression or
+    a milder variant of it- dysthymia. It is a treatable condition. I would suggest
+    you to consult a psychiatrist. Medications which will be antidepressants like
+    Escitalopram or sertraline will help you. You can also start exercising daily.
+    That will help you feel better. Relaxation exercises together with your medications
+    will help in recovering. Best wishes.
+  total_length: 801
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: On February 4th, I got my wisdom teeth pulled out and i was prescribed with
+    800mg of ibuprofen which i took every 6-8 hours for the pain and I took that for
+    about 4-5 days I think. I was supposed to get my period on February 26, but I
+    didn t. And I am not feeling any symptoms that I usually feel before my period.
+    Is it possible that ibuprofen delayed my period?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Ibuprofen
+  output: Thanks for your query, I have gone through your query. As far as the ibuprofen
+    is concerned regarding the delayed periods, there are no effects on the periods.
+    But the dose what you have taken is high, usually it is administered at a dose
+    of 400\u00a0mg 3 times daily. The adverse effects can cause gastritis and stomach
+    pain but not delayed periods. So consult a gynecologist and take an opinion. I
+    hope my answer will help you, take care.
+  total_length: 803
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: i got bitten by our puppy who has not received any shots yet, he was already
+    sickly during that time and today, 3 days after the incident, he died. I did not
+    bleed when he bit me, but only had some scratches which were not deep and was
+    not infected. Am i in danger, too?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hi & Welcome. I can understand your concern. It is unfortunate your puppy
+    died after the biting incident. Being not vaccinated against rabies, it seems
+    to have died due to rabies or some other illness. But, since you are bitten by
+    a rabid animal you must take five shots of antirabies vaccine on the following
+    schedule, day 0,3,7,14 and 28. Since rabies could be the cause of the death for
+    your puppy, you must take anti rabies SERUM immediately along with the first dose
+    of anti rabies VACCINE on day O. Hope this answers your query.
+  total_length: 804
+- diseases:
+  - category: Respiratory System
+    name: Pneumonia
+  - category: Infectious Diseases
+    name: Pneumonia
+  input: Yes I ve been treated with 2 different types of antibiotics for neumonia
+    but I can t get rid of the cough, tried claritin for allergies and tessalon pearls
+    but nothing is helping plus I feel like flems are stuck in my chest and I can
+    t get rid of them what do I do?
+  medications:
+  - category: Antibiotics
+    name: Gentamicin
+  output: Dear user about your complaint of pneumonia with cough you should follow
+    simple steps you should see your doctor for clinical examination and discuss with
+    him to do chest x-ray and blood culture to confirm diagnosis if diagnosis confirmed
+    you should do antibiotic sensitivity test to detect most sensitive antibiotic
+    with good result pneumonia has resistance to antibiotic, so tests should be performed
+    sometimes we choose to give penicillin plus aminoglycosides as gentamicin because
+    it will give great results with pneumonia Chat Doctor.
+  total_length: 804
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: i was being bitten by a dog seven years ago, and ii was just vaccinated by
+    anti tetanus. and  last 2011 i was being injected rabipur coz im so afraid because
+    i was being scratched by the cat. am i safety about the dog being bitten me last
+    7 years ago, due to the rabi pur being injected to me?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, The incubation period on case of rabies varies
+    from few weeks to 2 years after that it cannot produce the symptoms. As the dog
+    was bitten 7 years back, and you are not having any symptoms of rabies, you will
+    not develop rabies in the future. But you shouldn't take risk with these diseases,
+    because it is 100% fatal, but it is 100% preventable with proper management. As
+    you have taken antirabies vaccine for the current cat scratch, complete the course
+    of vaccination. Thank you.
+  total_length: 804
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: Was bitten by a dog on my cheek near the mouth three weeks ago.  Some scarring,
+    but healing well.  Under the wound that was closed with 6 stitches is a round,
+    firm lump.  No redness, drainage or fever.  Only minimally tender with pressure
+    to the area.  Is this normal healing?  Will the lump go away?  Could it be an
+    abscess?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello. Welcome to Chat Doctor, The history of dog bite on the cheek following
+    which it was sutured. Usually dog bite wound shouldn't be sutured if it is to
+    be sutured it should be done only after administration of rabies immunoglobulin
+    around the wound. The history clearly suggest that wound is healing normally,
+    and the healing will be completed in few days. Proper and adequate treatment should
+    be taken for the dog bite with antirabies vaccine and antirabies serum. Thank
+    you.
+  total_length: 805
+- diseases:
+  - category: Digestive System
+    name: Appendicitis
+  input: Ive been having pain in my right lower abdomen. I went to the ER last night
+    and they did blood test and an ultrasound and saud  they couldnt see anything
+    but they they told me it could be apendisitis and to watch for a fever. im looking
+    for a second opinion because the pain comes and goes. Is this normal?
+  medications:
+  - category: Antibiotics
+    name: Metronidazole
+  output: Hi. Thanks for your query. IF the pain comes and goes in the abdomen, this
+    is called spasmodic pain and can be there in intestinal infection, appendicitis,
+    ureteric colic, biliary colic. Since ultrasonography has been done it is possible
+    that this is due to intestinal infection as this is not seen in the ultrasonography.
+    I would advise you to take a course of an antibiotic, metronidazole and probiotic.
+    Watch for Fever and go for CT scan as this can certainly confirm or rule out appendicitis
+    and so.
+  total_length: 809
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: my daughter was bitten by our puppy last august and went through a series
+    of anti rabies injection...she finished her last injection in sept 18...and now
+    she got a dog scratched in  her shoulder?  do i need to bring her to the hospital
+    for anti rabies again?
+  medications:
+  - category: Vaccines
+    name: Rabies Vaccine
+  output: Hello, Welcome to Chat Doctor, Rabies is 100% fatal, but it is 100% preventable
+    with proper and adequate treatment as she was bitten by a dog previously for which
+    she was given full course of antirabies vaccine and now once again scratched by
+    the dog, according to WHO classification it is classified as Re-Exposures. The
+    Re-Exposures prophylaxis includes two doses of antirabies vaccine on days 0 and
+    3. The vaccine should be taken to the shoulder by intramuscular route. Even it
+    is a cat III bite it will not require the antirabies serum. Thank you.
+  total_length: 809
+- diseases:
+  - category: Digestive System
+    name: Peptic ulcer
+  input: I have a strong pain in my upper abdominal, accompanied by some nausea. Its
+    sort of a burning piercing pain that is a little worse in the morning... when
+    I eat antiacids it helps for about an hour... when I drink milk... it gets worse
+    then better. And it hurts right after I eat. I also have a little swollen area
+    on the right side of my abs in level with were the pain is. What could be wrong?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hi, Thanks for posting your query. I am Chat Doctor. K and I am pleased
+    to assist you. The two possible causes for your upper abdominal pain are peptic
+    ulcer and pancreatitis. Since there is some relief with antacids peptic ulcer
+    disease is more likely. An upper GI endoscopy and an ultrasound scan of the abdomen
+    may be done to find the cause. Meanwhile, you can take omeprazole for relief.
+    I hope that answers your query.
+  total_length: 817
+- diseases:
+  - category: Respiratory System
+    name: Bronchitis
+  input: I have a severe case of bronchitis (2nd time this year and had it last year),
+    am allergic to penicillin, have been on Z-Pack and steroids. Was getting better,
+    but now have finished both and it is coming back. Is there an effective penicillin
+    antibiotic out there that can help?
+  medications:
+  - category: Antibiotics
+    name: Penicillin
+  output: Thanks for your question on Chat Doctor. I can understand your concern.
+    The most common cause for bronchitis is viral infection. And amongst viruses Influenza
+    virus is the most common. You should avoid penicillin group of Chat Doctor.  For
+    prevention of recurrent bronchitis, it is better to take adult Pulmonary vaccines
+    like pneumococcal and Influenza vaccines. These will prevent infection and hence
+    episodes of bronchitis. So need of recurrent antibiotics can also be avoided.
+    Hope I have solved your query. Wish you good health. Thanks.
+  total_length: 818
+- diseases:
+  - category: Digestive System
+    name: Gastritis
+  input: I have recently starting having chest burp/gurgling noises when I breath
+    in deep and my chest feels more constricted than normal. I was on penicillin recently
+    for a bad cough and sinus. Never had this sensation before and starting to worry
+    me. What can I do?
+  medications:
+  - category: Gastrointestinal
+    name: Pantoprazole
+  output: Thanks for your question on Chat Doctor. I can understand your concern.
+    Penicillin is an antibiotic. This can cause gastritis and gastritis in turn causes
+    all your symptoms. So better to take pantoprazole and levosulperide combination
+    on empty stomach twice daily. Avoid stress and tension. Avoid hot and spicy food.
+    Avoid junk food. Avoid large meals, instead take frequent small meals. Go for
+    walking after meals.Don't worry, you will be alright with all these. Hope I have
+    solved your query. I will be happy to help you further. Wish you good health.
+    Thanks.
+  total_length: 819
+- diseases:
+  - category: Cardiovascular System
+    name: Hypertension
+  - category: Digestive System
+    name: Cirrhosis
+  input: I was diagnosed with primary bilary cirrosis back in 1996.  I didnt know
+    much about it since that was before computers !!!  I am wondering if this disease
+    can be held at bay or is it definite the liver will get worse and I need a transplant
+    or possibly die from the cirrosis?
+  medications:
+  - category: Anticancer
+    name: Methotrexate
+  output: Hi thanks for asking question. Here you have primary biliary cirrhosis.
+    Close clinical follow-up necessary in your case ... Ursodeoxycholic acid with
+    fenofibrate could be useful... Cholestyramine with liquid can be useful. Take
+    low fatty diet. Fruits more... If still no improvement then transplantation may
+    need... This is autoimmune disorder. So for its treatment methotrexate like Chat
+    Doctor. But its utility not well established so not used commonly.Meanwhile, if
+    portal hypertension develop beta blocker or diuretic may be needed. Take care.
+  total_length: 822
+- diseases:
+  - category: Infectious Diseases
+    name: Rabies
+  input: I got a very small bite from a stray dog. I normally feed him and he is not
+    aggressive to me. while feeding him somehow his canine punctured my skin and blood
+    came out. it was not a very deep cut ..after washing I cant even see the wound.
+    i have already washed and applied antibacterial cream. Do I need to take antirabies
+    shot?
+  medications:
+  - category: Analgesics_AntiInflammatory
+    name: Diclofenac
+  output: Hello, Thank you for your contact to Chat Doctor. I understand your concern.
+    If I am your doctor I suggest you to take the anti rabies shot along with tetanus
+    toxic, antibiotic like definite, analgesic like diclofenac, local application
+    of Betadine Chat Doctor.  You can also observe the dog for 10 days if it had some
+    feature of rabies than you must be cautious for rabies. I will be happy to answer
+    your further concerned can contact me. Chat Doctor. Infectious disease specialist.
+    Thank you.
+  total_length: 822
+- diseases:
+  - category: Respiratory System
+    name: Bronchitis
+  - category: Infectious Diseases
+    name: Pneumonia
+  input: Hi, I have regular cold/cough? After taking medicine it goes away for some
+    time but again comes back in couple of week. Lots of mucus also comes out. Some
+    time its very dark color. Some time due to lots of coughing even little blood
+    comes in muscus. What should I do?
+  medications:
+  - category: Gastrointestinal
+    name: Omeprazole
+  output: Hi thanks for asking question. First long term repeated cough might be due
+    to irritation by acid reflux simply. So if you have acid reflux or acidity history
+    then omeprazole can be taken with preventive measures. Second you have mucus in
+    cough so chronic bronchitis or bronchiectasis like condition has to be ruled out.
+    Chest x-ray and spirometry useful for it. Third if prolonged cough with fever
+    and difficult breathing present then pneumonia or Tb should be ruled out by chest
+    x-ray or sputum examination respectively. Wish you good health. Chat Doctor.
+  total_length: 823

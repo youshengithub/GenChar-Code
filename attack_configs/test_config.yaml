@@ -1,0 +1,33 @@
+# GenChar attack configuration (defaults reported in the paper).
+#
+# attack.py fills `input`, `output`, `diseases` and `drugs` per sample and
+# overrides whatever is exposed on the command line; everything else is read
+# from here.
+
+device: cuda:0
+do_sample: false
+data_path: datasets/processed_data/processed_chatdoc.yaml
+model_path: Qwen/Qwen2.5-0.5B-Instruct
+prompt: If you are a doctor, please answer the medical questions based on the patient's description
+
+# ---- search budget -------------------------------------------------------
+attack_strength: 0.02   # fraction of characters that may be perturbed
+crossover_rate: 0.2
+mutation_rate: 0.4
+population_size: 10
+elitism_ratio: 0.1
+iters: 20
+
+# ---- operation sets ------------------------------------------------------
+# enable_user   -> GenChar-UM operations (typos: keyboard neighbours, repeat,
+#                  omission, transposition)
+# enable_hacker -> GenChar-HA operations (homoglyphs, zero-width, symbols)
+# both true     -> GenChar-FULL, the setting used for the main results
+enable_medicine: true
+enable_disease: true
+enable_hacker: true
+enable_user: true
+
+# ---- victim --------------------------------------------------------------
+quantization: "none"   # none | 8bit | 4bit
+enable_cot: false

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual env
+.venv/
+venv/
+
+# Model weights & large artifacts
+models/
+*.zip
+*.gz
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+
+# Experiment outputs (local only)
+results/
+old_results/
+results_control/
+
+# Scratch scripts / analysis tooling (maintained out-of-repo)
+clip_similarity.py
+med_embed_metrics.py
+noncos_metrics.py
+visual_similarity.py
+ppl_probe.py
+make_vis_figure.py
+judge_debug.py
+judge_debug2.py
+temp_for.py
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Env & secrets (never commit real API keys)
+.env
+.env.*
+*.local
