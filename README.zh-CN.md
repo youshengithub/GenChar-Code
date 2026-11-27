@@ -35,6 +35,15 @@ GenChar 就是把这种「看不出异常」的脆弱性量出来。它把鲁棒
 **GenChar-FULL**，即论文主实验的设置。
 
 <p align="center">
+  <img src="docs/figures/fig1_threat_model.png" alt="威胁模型" width="820">
+</p>
+
+<p align="center"><em>
+图 1　威胁模型。左侧：上面是用户自己打错、漏字，下面是攻击者蓄意插入干扰字符或同形字；
+右侧：模型面对规范提问的几种反应 —— 正常作答、拒答、答错、乱码 —— 而被扰动过的输入会把它推向后者。
+</em></p>
+
+<p align="center">
   <img src="docs/figures/fig2_framework.png" alt="GenChar 框架总览" width="900">
 </p>
 

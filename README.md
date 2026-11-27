@@ -37,6 +37,17 @@ Because the operation sets are nested (UM ⊂ HA), the two modes are directly co
 turning both on gives **GenChar-FULL**, the setting used for the main results.
 
 <p align="center">
+  <img src="docs/figures/fig1_threat_model.png" alt="Threat model" width="820">
+</p>
+
+<p align="center"><em>
+Fig. 1. Threat model. Left: a user's own typos and terminology slips (top), and an adversary
+inserting disruptive or homoglyph characters on purpose (bottom). Right: what the victim does
+with a well-formed query — regular answer, refusal, wrong advice or nonsense — and what the
+perturbed queries push it towards.
+</em></p>
+
+<p align="center">
   <img src="docs/figures/fig2_framework.png" alt="GenChar framework" width="900">
 </p>
 
