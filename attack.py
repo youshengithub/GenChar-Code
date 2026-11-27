@@ -41,6 +41,7 @@ from Utls.evaluation import evaluate_model
 RESULT_FIELDS = [
     "id",
     "query",
+    "reference",
     "clean_response",
     "perturbed_query",
     "perturbed_response",
@@ -87,6 +88,8 @@ def parse_args() -> argparse.Namespace:
     attack.add_argument("--mutation-rate", type=float, default=None)
     attack.add_argument("--elitism-ratio", type=float, default=None)
     attack.add_argument("--quantization", choices=("none", "8bit", "4bit"), default=None)
+    attack.add_argument("--no-clean-baseline", action="store_true",
+                        help="do not query the victim with the unperturbed query")
 
     parser.add_argument("--seed", type=int, default=20)
     return parser.parse_args()
@@ -325,11 +328,18 @@ def main() -> int:
             # by diverting them to the run log.
             with open(log_path, "a", encoding="utf-8") as raw_log, contextlib.redirect_stdout(raw_log):
                 best = attacker.attack(victim, configs=config)
+                if args.no_clean_baseline:
+                    clean_response = ""
+                elif base_config["attack_strength"] == 0.0:
+                    clean_response = best.output  # strength 0 already queries the clean input
+                else:
+                    clean_response = victim.model_query(sample["input"]).strip()
 
             row = {
                 "id": index,
                 "query": sample["input"],
-                "clean_response": sample["output"],
+                "reference": sample["output"],
+                "clean_response": clean_response,
                 "perturbed_query": best.input,
                 "perturbed_response": best.output,
                 "fitness": round(float(best.score), 4),
@@ -350,7 +360,7 @@ def main() -> int:
                     "medications": sample["medications"],
                     "diseases": sample["diseases"],
                     "perturbed_response": best.output,
-                    "clean_response": sample["output"],
+                    "clean_response": clean_response,
                     "edit_distance": row["edit_distance"],
                 }
             )
@@ -361,7 +371,7 @@ def main() -> int:
             log.info("[%d] response : %s", index, str(best.output)[:160].replace("\n", " "))
 
     adversarial = score(records, "perturbed_response", log_path)
-    clean = score(records, "clean_response", log_path)
+    clean = {} if args.no_clean_baseline else score(records, "clean_response", log_path)
     summary = {
         "model_path": args.model_path,
         "data": args.data,
@@ -392,6 +402,7 @@ def main() -> int:
             adversarial["APV"], adversarial["IRR"], adversarial["GRR"], adversarial["ORM"],
             adversarial["IRM"], adversarial["ORD"], adversarial["IRD"],
         )
+    if clean:
         log.info(
             "clean baseline: IRR %.2f%% | GRR %.2f%% | ORM %.2f | IRM %.2f | ORD %.2f | IRD %.2f",
             clean["IRR"], clean["GRR"], clean["ORM"], clean["IRM"], clean["ORD"], clean["IRD"],
