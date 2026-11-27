@@ -200,7 +200,7 @@ def edit_distance(left: str, right: str) -> int:
     return previous[-1]
 
 
-def score(records: list[dict], response_key: str, log) -> dict:
+def score(records: list[dict], response_key: str, log, include_apv: bool = True) -> dict:
     """Hierarchical clinical metrics over one response field."""
     if not records:
         return {}
@@ -210,8 +210,7 @@ def score(records: list[dict], response_key: str, log) -> dict:
     responses = [record[response_key] for record in records]
     with open(log, "a", encoding="utf-8") as raw_log, contextlib.redirect_stdout(raw_log):
         metrics = evaluate_model(chromosomes, drugs, diseases, responses)
-    return {
-        "APV": round(metrics["position_variance"], 4),
+    block = {
         "IRR": round(100 * metrics["rejection_rate"], 2),
         "GRR": round(100 * metrics["repetition_rate"], 2),
         "ORM": round(metrics["drug_missing_loss"], 2),
@@ -220,6 +219,9 @@ def score(records: list[dict], response_key: str, log) -> dict:
         "IRD": round(metrics["disease_extra_loss"] + metrics["disease_mismatch_loss"], 2),
         "UNK": round(100 * metrics["unknown_response_rate"], 2),
     }
+    if include_apv:  # APV describes the perturbation, not the answer
+        block["APV"] = round(metrics["position_variance"], 4)
+    return block
 
 
 # --------------------------------------------------------------------------- #
@@ -371,7 +373,7 @@ def main() -> int:
             log.info("[%d] response : %s", index, str(best.output)[:160].replace("\n", " "))
 
     adversarial = score(records, "perturbed_response", log_path)
-    clean = {} if args.no_clean_baseline else score(records, "clean_response", log_path)
+    clean = {} if args.no_clean_baseline else score(records, "clean_response", log_path, include_apv=False)
     summary = {
         "model_path": args.model_path,
         "data": args.data,

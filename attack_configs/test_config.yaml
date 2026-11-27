@@ -1,8 +1,10 @@
-# GenChar attack configuration (defaults reported in the paper).
+# GenChar attack configuration — the file shipped with the paper's code.
 #
 # attack.py fills `input`, `output`, `diseases` and `drugs` per sample and
 # overrides whatever is exposed on the command line; everything else is read
-# from here.
+# from here.  The hyper-parameter study in the paper settles on 40 generations
+# and a population of 20, which is what the quick-start command passes
+# explicitly.
 
 device: cuda:0
 do_sample: false
