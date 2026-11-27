@@ -119,10 +119,11 @@ except the loss metrics:
 | GenChar-UM | 0.092 | 1.26 | 3.07 | 4.10 | 11.96 | 6.53 | 12.41 |
 | GenChar-FULL | 0.085 | 3.13 | 4.82 | 6.83 | 18.23 | 8.22 | 19.27 |
 
-**Scaling.** Robustness does not improve smoothly with size but switches: below 3B parameters
-the models collapse (IRD > 10 at a 10% budget), above 14B they saturate (IRD < 2). Large
-models keep IRR and GRR at zero while their IRM keeps climbing — the *silent failure* mode,
-where the model neither refuses nor babbles, it just answers wrong with confidence.
+**Scaling.** Robustness does not improve smoothly with size but switches: the 0.5B model
+collapses at a 10% budget (IRD 11.9), the 3B model is already badly degraded (IRM 12.8), and
+from 14B upwards the damage saturates (IRD < 2). Large models keep IRR and GRR at zero while
+their IRM keeps climbing — the *silent failure* mode, where the model neither refuses nor
+babbles, it just answers wrong with confidence.
 
 ## Installation
 
