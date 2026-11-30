@@ -77,6 +77,13 @@
       .points, .metrics, .pair { grid-template-columns:1fr; }
       iframe { height:460px; }
     }
+
+    /* bilingual video switch */
+    .lang-switch { display:flex; gap:8px; margin:0 0 14px; }
+    .lang-btn { font:inherit; font-size:.86rem; font-weight:700; padding:7px 16px; border-radius:999px;
+                border:1px solid var(--border); background:#fdfdf9; color:var(--muted); cursor:pointer; }
+    .lang-btn:hover { border-color:var(--deep); color:var(--deep); }
+    .lang-btn.active { background:var(--deep); border-color:var(--deep); color:#fff; }
 </style>
 </head>
 <body>
@@ -84,7 +91,7 @@
   <nav class="wrap" aria-label="站点导航">
     <a class="brand" href="https://youshengithub.github.io/">Shen You <span>游珅</span></a>
     <div class="links">
-      <a href="#abstract">简介</a><a href="#method">方法</a><a href="#results">结果</a><a href="#paper">论文</a>
+      <a href="#video">讲解视频</a><a href="#abstract">简介</a><a href="#method">方法</a><a href="#results">结果</a><a href="#paper">论文</a>
     </div>
   </nav>
   <div class="wrap">
@@ -98,6 +105,31 @@
 </header>
 
 <main class="wrap">
+
+  <section id="video">
+  <div class="lang-switch" role="tablist" aria-label="视频语言 / video language">
+    <button type="button" class="lang-btn active" data-lang="zh" role="tab" aria-selected="true">中文</button>
+    <button type="button" class="lang-btn" data-lang="en" role="tab" aria-selected="false">English</button>
+  </div>
+  <figure class="video-block" data-lang="zh">
+    <div class="video-frame">
+      <video controls playsinline preload="none" poster="media/figures/fig2_framework.png" aria-label="中文讲解视频">
+        <source src="media/genchar-zh.mp4" type="video/mp4">
+        你的浏览器不支持 video 标签，可以直接下载 <a href="media/genchar-zh.mp4">MP4 文件</a>。
+      </video>
+    </div>
+    <figcaption>中文讲解（4K，3 分 12 秒）：字符级扰动如何让医疗大模型安静地答错，以及五个临床风险等级怎么打分。</figcaption>
+  </figure>
+  <figure class="video-block" data-lang="en" hidden>
+    <div class="video-frame">
+      <video controls playsinline preload="none" poster="media/figures/fig2_framework.png" aria-label="Video explainer in English">
+        <source src="media/genchar-en.mp4" type="video/mp4">
+        你的浏览器不支持 video 标签，可以直接下载 <a href="media/genchar-en.mp4">MP4 文件</a>。
+      </video>
+    </div>
+    <figcaption>English narration (4K, 3 min 12 s): how character-level perturbations make clinical LLMs answer wrongly without refusing, and how the five severity tiers are scored.</figcaption>
+  </figure>
+  </section>
   
 
   <section id="abstract">
