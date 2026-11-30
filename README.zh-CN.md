@@ -10,6 +10,8 @@
 
 *投稿 IEEE Journal of Biomedical and Health Informatics 的论文官方实现。*
 
+**[项目主页](https://youshengithub.github.io/GenChar-Code/) · [论文 PDF](https://youshengithub.github.io/GenChar-Code/paper.pdf)**
+
 </div>
 
 ---

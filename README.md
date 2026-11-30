@@ -10,6 +10,8 @@
 
 *Official implementation of the manuscript submitted to IEEE Journal of Biomedical and Health Informatics.*
 
+**[Project page](https://youshengithub.github.io/GenChar-Code/) · [Paper PDF](https://youshengithub.github.io/GenChar-Code/paper.pdf)**
+
 </div>
 
 ---
