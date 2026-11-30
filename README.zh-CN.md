@@ -2,6 +2,8 @@
 
 # GenChar
 
+**[English](README.md) · [中文](README.zh-CN.md)**
+
 **面向医疗智能体的鲁棒性评估：大语言模型非语义扰动评测框架**
 
 [![IEEE JBHI](https://img.shields.io/badge/IEEE%20J.%20Biomed.%20Health%20Inform.-under%20review-1f4e9c)](#引用)

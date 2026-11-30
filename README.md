@@ -2,6 +2,8 @@
 
 # GenChar
 
+**[English](README.md) · [中文](README.zh-CN.md)**
+
 **Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models**
 
 [![IEEE JBHI](https://img.shields.io/badge/IEEE%20J.%20Biomed.%20Health%20Inform.-under%20review-1f4e9c)](#citation)

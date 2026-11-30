@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="GenChar：面向医疗大模型的字符级扰动鲁棒性评估框架，IEEE JBHI 在审论文与代码。">
+<meta name="description" content="Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models — project page with the paper, code and a 4K explainer.">
 <meta name="theme-color" content="#101a23">
-<title>Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models · GenChar</title>
+<title>Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models · genchar</title>
 <style>
     :root { color-scheme: light; --text:#13242e; --muted:#4c6169; --paper:#f5f5ef; --dark:#101a23;
             --mint:#a4ead3; --border:#d8ded7; --key:#8fd0c8; --tint:#e3f0ee; --deep:#1f635c; }
@@ -84,111 +84,90 @@
                 border:1px solid var(--border); background:#fdfdf9; color:var(--muted); cursor:pointer; }
     .lang-btn:hover { border-color:var(--deep); color:var(--deep); }
     .lang-btn.active { background:var(--deep); border-color:var(--deep); color:#fff; }
+
+    nav .lang { margin-left:14px; padding:5px 13px; border-radius:999px; border:1px solid #3a4d54;
+                color:#c9d8d5; font-size:.86rem; font-weight:700; text-decoration:none; white-space:nowrap; }
+    nav .lang:hover { color:var(--mint); border-color:var(--mint); }
+
+    nav .lang { margin-left:14px; padding:5px 13px; border-radius:999px; border:1px solid #3a4d54;
+                color:#c9d8d5; font-size:.86rem; font-weight:700; text-decoration:none; white-space:nowrap; }
+    nav .lang:hover { color:var(--mint); border-color:var(--mint); }
 </style>
 </head>
 <body>
 <header class="mast">
-  <nav class="wrap" aria-label="站点导航">
+  <nav class="wrap" aria-label="Site navigation">
     <a class="brand" href="https://youshengithub.github.io/">Shen You <span>游珅</span></a>
     <div class="links">
-      <a href="#video">讲解视频</a><a href="#abstract">简介</a><a href="#method">方法</a><a href="#results">结果</a><a href="#paper">论文</a>
+      <a href="#video">Video</a><a href="#method">Method</a><a href="#results">Results</a><a href="#paper">Paper</a>
     </div>
+    <a class="lang" href="zh.html" hreflang="zh-Hans">中文</a>
   </nav>
   <div class="wrap">
     <p class="venue">IEEE Journal of Biomedical and Health Informatics · Under Review</p>
     <h1>Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models</h1>
-    <p class="zh">字符级扰动下的医疗大模型鲁棒性评估：让模型悄悄答错，而不是明显拒答</p>
+    <p class="zh">A typo and a homoglyph are enough: making clinical LLMs answer wrongly instead of refusing</p>
     <p class="authors">Shen You, Zhongshen Li, Danei Gong, Junkai Ji, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong</p>
     <p class="affil">City University of Hong Kong · Shenzhen University · Jilin University</p>
-    <div class="cta"><a class="btn primary" href="paper.pdf">论文 PDF</a><a class="btn" href="https://github.com/youshengithub/GenChar-Code">代码仓库</a></div>
+    <div class="cta">
+      <a class="btn primary" href="#video">Watch the explainer <span aria-hidden="true">↓</span></a>
+      <a class="btn" href="paper.pdf">Paper PDF</a>
+      <a class="btn" href="https://github.com/youshengithub/GenChar-Code">Code</a>
+    </div>
   </div>
 </header>
 
 <main class="wrap">
-
   <section id="video">
-  <div class="lang-switch" role="tablist" aria-label="视频语言 / video language">
-    <button type="button" class="lang-btn active" data-lang="zh" role="tab" aria-selected="true">中文</button>
-    <button type="button" class="lang-btn" data-lang="en" role="tab" aria-selected="false">English</button>
-  </div>
-  <figure class="video-block" data-lang="zh">
-    <div class="video-frame">
-      <video controls playsinline preload="none" poster="media/figures/fig2_framework.png" aria-label="中文讲解视频">
-        <source src="media/genchar-zh.mp4" type="video/mp4">
-        你的浏览器不支持 video 标签，可以直接下载 <a href="media/genchar-zh.mp4">MP4 文件</a>。
-      </video>
-    </div>
-    <figcaption>中文讲解（4K，3 分 12 秒）：字符级扰动如何让医疗大模型安静地答错，以及五个临床风险等级怎么打分。</figcaption>
-  </figure>
-  <figure class="video-block" data-lang="en" hidden>
-    <div class="video-frame">
-      <video controls playsinline preload="none" poster="media/figures/fig2_framework.png" aria-label="Video explainer in English">
-        <source src="media/genchar-en.mp4" type="video/mp4">
-        你的浏览器不支持 video 标签，可以直接下载 <a href="media/genchar-en.mp4">MP4 文件</a>。
-      </video>
-    </div>
-    <figcaption>English narration (4K, 3 min 12 s): how character-level perturbations make clinical LLMs answer wrongly without refusing, and how the five severity tiers are scored.</figcaption>
-  </figure>
+    <figure>
+      <div class="video-frame">
+        <video controls playsinline preload="none" poster="figures/fig2_framework.png" aria-label="4K explainer in English">
+          <source src="media/genchar-en.mp4" type="video/mp4">
+          Your browser does not support the video tag; you can download the <a href="media/genchar-en.mp4">MP4 file</a>.
+        </video>
+      </div>
+      <figcaption>English narration (4K, 3 min 12 s). The <a href="zh.html">Chinese version</a> carries the same explainer with Mandarin narration.</figcaption>
+    </figure>
   </section>
-  
 
   <section id="abstract">
-    <h2>研究简介</h2>
-    <p class="body">医疗大模型的错误不是分数掉几个点，而是病人吃错药。真正危险的失败也不是模型说出荒谬的话，而是它看起来一切正常：一句带两个错别字的提问，或者把拉丁字母换成西里尔同形字，医生扫一眼看不出异常，模型却漏掉了诊断、开错了药。</p><p class="body">GenChar 把鲁棒性评估当成攻击问题来做：用遗传算法搜索一组字符级、不改语义的替换，让临床危害最大；再用一套对齐临床风险等级的指标，给模型在扰动后的回答打分。</p>
-    <details>
-      <summary>英文摘要</summary>
-      <p>Large language models are widely deployed in healthcare, where diagnostic accuracy and safety are critical, yet their robustness under non-semantic input variation remains unclear. We propose an attack-for-evaluation framework: a genetic algorithm searches character-level substitutions that preserve meaning, and a tiered metric hierarchy aligned with clinical risk scores the resulting answers.</p>
-    </details>
+    <h2>Overview</h2>
+    <p class="body">A wrong answer from a clinical language model is not a dropped point of accuracy, it is a patient on the wrong drug. The dangerous failure is not the model saying something absurd — it is the model looking perfectly normal: a query with two typos, or Latin letters swapped for Cyrillic homoglyphs, reads fine to a clinician while the model misses the diagnosis and prescribes the wrong medication.</p>
+    <p class="body">GenChar treats robustness as an attack problem. A genetic algorithm searches character-level substitutions that preserve meaning and maximise clinical harm, and a metric hierarchy aligned with clinical risk scores the answers.</p>
   </section>
 
   <section id="method">
-    <h2>方法</h2>
-    <p class="body">两个威胁场景共用一套编码：用户手误（UM）与恶意攻击（HA）。两套操作集是包含关系，所以可以直接对比，也可以同时开启。</p>
-    <div class="points"><div><strong>字符级替换</strong><p>UM 用键盘邻键、重复、漏字、换位；HA 用同形字、零宽字符和符号插入。占位符编码让插入与删除也成为可搜索的操作。</p></div><div><strong>遗传算法搜索</strong><p>染色体是一组“位置 + 替换项”基因，位置互不重复；排名选择、基因池交叉、按字段变异。</p></div><div><strong>分层评估</strong><p>从扰动隐蔽性（APV）到服务不可用（IRR / GRR），再到用药与诊断的漏报错报（ORM / IRM / ORD / IRD）。</p></div></div>
+    <h2>Method</h2>
+    <div class="points">
+        <div><strong>Character-level operations</strong><p>User-mistake mode uses keyboard neighbours, repetition, deletion and transposition; the adversarial mode adds homoglyphs, zero-width characters and symbol insertion. Placeholder encoding makes insertion and deletion searchable.</p></div>
+        <div><strong>Genetic search</strong><p>A chromosome is a set of position-substitution genes with no repeated positions; rank selection, gene-pool crossover and field-wise mutation drive it.</p></div>
+        <div><strong>Tiered evaluation</strong><p>From perturbation stealth (APV) to service denial (IRR, GRR) and then to medication and diagnosis errors (ORM, IRM, ORD, IRD).</p></div>
+    </div>
     <figure>
-      <img class="fig" src="figures/fig2_framework.png" alt="GenChar 整体框架" loading="lazy">
-      <figcaption>图 2　整体框架：从数据集生成对抗样本，受害模型作答，评估模块按五个临床严重等级打分。</figcaption>
+      <img class="fig" src="figures/fig2_framework.png" alt="">
+      <figcaption>Fig. 2. The framework: adversarial samples are generated from the dataset, the victim answers, and the evaluation module scores the answers on five clinical severity tiers.</figcaption>
     </figure>
   </section>
 
   <section id="results">
-    <h2>主要结果</h2>
-    <div class="metrics"><div class="metric"><b>18.23</b><span>用药错误 IRM（干净输入为 0.63）</span></div><div class="metric"><b>19.27</b><span>诊断错误 IRD（干净输入为 0.54）</span></div><div class="metric"><b>11.96</b><span>仅用户手误模式下的 IRM，说明不用同形字也能伤到模型</span></div></div>
-    <p class="body">在 BioMistral 上、2% 扰动强度下，GenChar-FULL 把用药错误从 0.63 推到 18.23、诊断错误从 0.54 推到 19.27，而拒答率只有 3.13%、乱码率 4.82%——模型没有拒答，也没有胡言乱语，只是安静地答错了。这正是临床上最难被发现的一类失败。</p><p class="body">与 GCG、AmpleGCG、AutoDAN 相比，在 MedPaLM2 上 2% 预算时 IRM 为 11.45（基线均不超过 1.15），10% 预算时为 11.05（基线低于 2.0）；配对 t 检验在 IRM、ORD、IRD 三项上均显著（p &lt; 0.01）。</p>
+    <h2>Results</h2>
+    <p class="body">At a 2% budget on MedPaLM2, GenChar reaches IRM 11.45 where GCG, AmpleGCG and AutoDAN stay at or below 1.15; at 10% it reaches 11.05 while the baselines plateau below 2.0. Paired t-tests put IRM, ORD and IRD significantly ahead of every baseline (p &lt; 0.01).</p>
+    <p class="body">On BioMistral at 2% strength, GenChar-FULL moves medication errors from 0.63 to 18.23 and diagnosis errors from 0.54 to 19.27 while the refusal rate stays at 3.13% — the model does not refuse and does not babble, it just answers wrongly.</p>
     <figure>
-      <img class="fig" src="figures/fig5_evaluation.png" alt="五级评估模块" loading="lazy">
-      <figcaption>图 5　评估模块：扰动质量、拒答检测、乱码检测，再到用药与诊断对照标签的核查。</figcaption>
+      <img class="fig" src="figures/fig5_evaluation.png" alt="">
+      <figcaption>Fig. 5. The evaluation module: perturbation quality, refusal detection, gibberish detection, then the check against medication and diagnosis labels.</figcaption>
     </figure>
   </section>
 
   <section id="paper">
-    <h2>论文</h2>
-    <p class="body">论文在 IEEE Journal of Biomedical and Health Informatics 审稿中。以下为作者编译稿（由仓库中的 LaTeX 源生成）。</p>
-    <div class="paper-actions"><a href="paper.pdf">在线预览 / 下载 PDF</a></div>
-    <iframe src="paper.pdf" title="GenChar 论文 PDF" loading="lazy"></iframe>
-    <p class="notice">本页与 PDF 供学术交流使用；录用后以 IEEE Xplore 的正式版本为准。</p>
-  </section>
-
-  <section id="cite">
-    <h2>引用</h2>
-    <pre>@article{you2026genchar,
-  title   = {Towards Secure Healthcare AI Agents: A Robustness Evaluation Framework for Large Language Models},
-  author  = {You, Shen and Li, Zhongshen and Gong, Danei and Ji, Junkai and Lin, Qiuzhen
-             and Li, Xiangtao and Wong, Ka-Chun},
-  journal = {IEEE Journal of Biomedical and Health Informatics},
-  year    = {2026},
-  note    = {Under review}
-}</pre>
+    <h2>Paper</h2>
+    <div class="paper-actions">
+      <a href="paper.pdf">Read or download the PDF</a>
+    </div>
+    <p class="notice">The PDF is the author's copy. Where a publisher version exists, cite that one.</p>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>GenChar · IEEE JBHI（在审）</span>
-    <span><a href="https://youshengithub.github.io/">个人主页</a> ·
-          <a href="https://youshengithub.github.io/research-demos/">全部研究演示</a> ·
-          <a href="https://github.com/youshengithub/GenChar-Code">代码</a></span>
-  </div>
-</footer>
+<footer><div class="wrap"><span>Shen You · genchar</span><a href="https://youshengithub.github.io/">Back to the homepage ↑</a></div></footer>
 </body>
 </html>
