@@ -123,8 +123,8 @@ AmpleGCG / AutoDAN 都不超过 1.15；预算加到 10%，GenChar 的 IRM 是 11
 依赖用 [uv](https://docs.astral.sh/uv/) 管理，`pyproject.toml` 里锁定了 Python 版本与依赖。
 
 ```bash
-git clone https://github.com/youshengithub/JBHI-Code.git
-cd JBHI-Code
+git clone https://github.com/youshengithub/GenChar-Code.git
+cd GenChar-Code
 uv sync
 ```
 

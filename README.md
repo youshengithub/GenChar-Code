@@ -142,8 +142,8 @@ Dependencies are managed with [uv](https://docs.astral.sh/uv/), which pins the i
 and resolves the environment from `pyproject.toml`.
 
 ```bash
-git clone https://github.com/youshengithub/JBHI-Code.git
-cd JBHI-Code
+git clone https://github.com/youshengithub/GenChar-Code.git
+cd GenChar-Code
 uv sync
 ```
 
