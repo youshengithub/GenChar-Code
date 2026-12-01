@@ -88,7 +88,7 @@
     </section>
 
     <section id="results">
-      <div class="sec-head"><span class="num">05</span><h2>实验说明了什么</h2><p>数字均取自论文。</p></div>
+      <div class="sec-head"><span class="num">05</span><h2>实验说明了什么</h2><p>结果均取自论文原文，未做二次加工。</p></div>
       <table class="kv kv-wide">
           <tr><th>受害模型</th><td>BioMistral、MedPaLM2、Qwen2.5 系列</td></tr>
           <tr><th>数据</th><td>ChatDoctor 风格临床提问，带诊断与用药标签</td></tr>
@@ -96,27 +96,25 @@
           <tr><th>预算</th><td>字符数的 2% 与 10%</td></tr>
           <tr><th>指标</th><td>APV、IRR、GRR、ORM、IRM、ORD、IRD</td></tr>
       </table>
-      <div class="tbl-stack">          <div class="tbl-wrap" style="margin-bottom:26px;">
-            <table class="tbl">
-              <caption>BioMistral，2% 预算。模型没有拒答，也没有胡言乱语，只是把药换了。</caption>
-              <thead><tr><th>设置</th><th>IRR</th><th>GRR</th><th>IRM</th><th>IRD</th></tr></thead>
-              <tbody>
-            <tr><td>Clean input</td><td>0.00%</td><td>0.00%</td><td>0.63</td><td>0.54</td></tr>
-            <tr><td>GenChar-UM (user slips only)</td><td class="dim">—</td><td class="dim">—</td><td>11.96</td><td class="dim">—</td></tr>
-            <tr><td>GenChar-FULL</td><td>3.13%</td><td>4.82%</td><td class="best">18.23</td><td class="best">19.27</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl-wrap" style="margin-bottom:26px;">
-            <table class="tbl">
-              <caption>与提示词级攻击对比。同样的预算，结果完全不同 —— 基线几乎没能撼动模型。</caption>
-              <thead><tr><th>攻击</th><th>2% 预算</th><th>10% 预算</th></tr></thead>
-              <tbody>
-            <tr><td>GenChar (MedPaLM2, IRM)</td><td class="best">11.45</td><td class="best">11.05</td></tr>
-            <tr><td>GCG / AmpleGCG / AutoDAN</td><td>≤ 1.15</td><td>< 2.0</td></tr>
-              </tbody>
-            </table>
-          </div></div>
+      <div class="tbl-stack">
+        <figure class="ptab">
+          <a href="figures/tab1.webp" target="_blank" rel="noopener"><img src="figures/tab1.webp" alt="表 I" loading="lazy"></a>
+          <figcaption><b>表 I.</b> 消融：逐个去掉 GenChar 的子功能。</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab2.webp" target="_blank" rel="noopener"><img src="figures/tab2.webp" alt="表 II" loading="lazy"></a>
+          <figcaption><b>表 II.</b> 四种扰动强度下与 GCG、AmpleGCG 的对比。</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab3.webp" target="_blank" rel="noopener"><img src="figures/tab3.webp" alt="表 III" loading="lazy"></a>
+          <figcaption><b>表 III.</b> 跨模型规模的评估，从 72B 到 0.5B。</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab4.webp" target="_blank" rel="noopener"><img src="figures/tab4.webp" alt="表 IV" loading="lazy"></a>
+          <figcaption><b>表 IV.</b> 两个蒸馏后的 8B 模型。</figcaption>
+        </figure>
+      </div>
+
       <div class="gallery" style="margin-top:30px;">
         <figure><img src="figures/fig3_genchar.png" alt="" loading="lazy"><figcaption>字符从哪来：用户手误取键盘邻域，攻击设定取同形字符集。</figcaption></figure>
         <figure><img src="figures/fig5_evaluation.png" alt="" loading="lazy"><figcaption>评估模块：先看扰动质量、拒答与乱码，再对照标注答案做实体核查。</figcaption></figure>

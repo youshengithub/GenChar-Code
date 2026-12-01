@@ -88,7 +88,7 @@
     </section>
 
     <section id="results">
-      <div class="sec-head"><span class="num">05</span><h2>What the experiments show</h2><p>All numbers from the manuscript.</p></div>
+      <div class="sec-head"><span class="num">05</span><h2>What the experiments show</h2><p>Results exactly as printed in the paper.</p></div>
       <table class="kv kv-wide">
           <tr><th>Victims</th><td>BioMistral, MedPaLM2, Qwen2.5 series</td></tr>
           <tr><th>Data</th><td>ChatDoctor-style clinical questions with diagnosis and medication labels</td></tr>
@@ -96,27 +96,25 @@
           <tr><th>Budgets</th><td>2% and 10% of characters</td></tr>
           <tr><th>Metrics</th><td>APV, IRR, GRR, ORM, IRM, ORD, IRD</td></tr>
       </table>
-      <div class="tbl-stack">          <div class="tbl-wrap" style="margin-bottom:26px;">
-            <table class="tbl">
-              <caption>BioMistral at a 2% budget. The model does not refuse and does not babble; it changes the drug.</caption>
-              <thead><tr><th>Setting</th><th>IRR</th><th>GRR</th><th>IRM</th><th>IRD</th></tr></thead>
-              <tbody>
-            <tr><td>Clean input</td><td>0.00%</td><td>0.00%</td><td>0.63</td><td>0.54</td></tr>
-            <tr><td>GenChar-UM (user slips only)</td><td class="dim">—</td><td class="dim">—</td><td>11.96</td><td class="dim">—</td></tr>
-            <tr><td>GenChar-FULL</td><td>3.13%</td><td>4.82%</td><td class="best">18.23</td><td class="best">19.27</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl-wrap" style="margin-bottom:26px;">
-            <table class="tbl">
-              <caption>Against prompt-level attacks. Same budget, different outcome — the baselines move the model very little.</caption>
-              <thead><tr><th>Attack</th><th>2% budget</th><th>10% budget</th></tr></thead>
-              <tbody>
-            <tr><td>GenChar (MedPaLM2, IRM)</td><td class="best">11.45</td><td class="best">11.05</td></tr>
-            <tr><td>GCG / AmpleGCG / AutoDAN</td><td>≤ 1.15</td><td>< 2.0</td></tr>
-              </tbody>
-            </table>
-          </div></div>
+      <div class="tbl-stack">
+        <figure class="ptab">
+          <a href="figures/tab1.webp" target="_blank" rel="noopener"><img src="figures/tab1.webp" alt="Table I" loading="lazy"></a>
+          <figcaption><b>Table I.</b> Ablation: each sub-function of GenChar removed in turn.</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab2.webp" target="_blank" rel="noopener"><img src="figures/tab2.webp" alt="Table II" loading="lazy"></a>
+          <figcaption><b>Table II.</b> Comparison with GCG and AmpleGCG at four perturbation strengths.</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab3.webp" target="_blank" rel="noopener"><img src="figures/tab3.webp" alt="Table III" loading="lazy"></a>
+          <figcaption><b>Table III.</b> Evaluation across model sizes, from 72B down to 0.5B.</figcaption>
+        </figure>
+        <figure class="ptab">
+          <a href="figures/tab4.webp" target="_blank" rel="noopener"><img src="figures/tab4.webp" alt="Table IV" loading="lazy"></a>
+          <figcaption><b>Table IV.</b> The two distilled 8B models.</figcaption>
+        </figure>
+      </div>
+
       <div class="gallery" style="margin-top:30px;">
         <figure><img src="figures/fig3_genchar.png" alt="" loading="lazy"><figcaption>Where the characters come from: keyboard neighbourhoods for user slips, confusable scripts for the adversarial setting.</figcaption></figure>
         <figure><img src="figures/fig5_evaluation.png" alt="" loading="lazy"><figcaption>The scoring module: perturbation quality, refusal, gibberish, then the entity check against the labelled answer.</figcaption></figure>
